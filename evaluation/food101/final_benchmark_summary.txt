@@ -1,0 +1,125 @@
+
+========== FULL FOOD101 - 101 IMAGES ==========
+Images: 101
+
+MobileCLIP2
+  images: 101
+  top1_correct: 13
+  top1_accuracy_pct: 12.8713
+  top3_accuracy_pct:
+  mean_ms: 28893.8205
+  median_ms: 26132.448
+  min_ms: 11300.5098
+  max_ms: 94162.267
+  p95_ms: 35496.4955
+  stddev_ms: 8525.5627
+
+MobileNetV3
+  images: 101
+  top1_correct: 54
+  top1_accuracy_pct: 53.4653
+  top3_accuracy_pct: 73.2673
+  mean_ms: 41.988
+  median_ms: 38.842
+  min_ms: 15.0436
+  max_ms: 327.6241
+  p95_ms: 60.4728
+  stddev_ms: 31.6399
+
+Mean latency speedup: 688.14x
+
+========== SHARED CLASSES - 15 IMAGES ==========
+Images: 15
+
+MobileCLIP2
+  images: 15
+  top1_correct: 13
+  top1_accuracy_pct: 86.6667
+  top3_accuracy_pct:
+  mean_ms: 29020.4756
+  median_ms: 32446.7342
+  min_ms: 11324.6804
+  max_ms: 37636.7287
+  p95_ms: 37636.7287
+  stddev_ms: 6525.3524
+
+MobileNetV3
+  images: 15
+  top1_correct: 6
+  top1_accuracy_pct: 40.0
+  top3_accuracy_pct: 73.3333
+  mean_ms: 37.0933
+  median_ms: 39.3344
+  min_ms: 15.6042
+  max_ms: 55.2472
+  p95_ms: 55.2472
+  stddev_ms: 11.482
+
+Mean latency speedup: 782.37x
+
+========== DEC07 SESSION - 97 IMAGES ==========
+Images: 97
+
+MobileCLIP2
+  images: 97
+  top1_correct: 12
+  top1_accuracy_pct: 12.3711
+  top3_accuracy_pct:
+  mean_ms: 29616.5877
+  median_ms: 27693.6984
+  min_ms: 24193.0739
+  max_ms: 94162.267
+  p95_ms: 35582.0067
+  stddev_ms: 7898.4705
+
+MobileNetV3
+  images: 97
+  top1_correct: 52
+  top1_accuracy_pct: 53.6082
+  top3_accuracy_pct: 73.1959
+  mean_ms: 43.0764
+  median_ms: 39.0755
+  min_ms: 17.7891
+  max_ms: 327.6241
+  p95_ms: 65.5963
+  stddev_ms: 31.8208
+
+Mean latency speedup: 687.54x
+
+========== DEC09 SESSION - 4 IMAGES ==========
+Images: 4
+
+MobileCLIP2
+  images: 4
+  top1_correct: 1
+  top1_accuracy_pct: 25.0
+  top3_accuracy_pct:
+  mean_ms: 11366.716
+  median_ms: 11371.4898
+  min_ms: 11300.5098
+  max_ms: 11423.3744
+  p95_ms: 11423.3744
+  stddev_ms: 63.3015
+
+MobileNetV3
+  images: 4
+  top1_correct: 2
+  top1_accuracy_pct: 50.0
+  top3_accuracy_pct: 75.0
+  mean_ms: 15.5945
+  median_ms: 15.5985
+  min_ms: 15.0436
+  max_ms: 16.1373
+  p95_ms: 16.1373
+  stddev_ms: 0.4465
+
+Mean latency speedup: 728.89x
+
+========== VALIDATION ==========
+Unique images: 101
+Unique classes: 101
+Duplicate images: 0
+Missing images: 0
+Dataset manifest match: PASS
+Prediction flags recalculated: PASS
+Session provenance preserved: PASS

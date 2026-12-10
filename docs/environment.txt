@@ -1,0 +1,15 @@
+FreshPlate Development Environment
+
+Python 3.10.22
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-26.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)
+git version 2.53.0
+aarch64
+
+Node.js: 22.24.0
+npm: 10.9.9
+Android ABI: arm64-v8a
+Android minimum SDK: 28
+Android target SDK: 35
+Application version: 1.0

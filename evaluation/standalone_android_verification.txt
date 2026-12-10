@@ -1,0 +1,19 @@
+FreshPlate Standalone Android Verification
+
+Verification date: 9 December 2026
+Verification method: Manual user testing
+
+PASS: Welcome screen opens correctly
+PASS: Main chat interface opens
+PASS: Food photograph can be selected
+PASS: Food recognition produces a prediction
+PASS: Food confirmation works
+PASS: Nutritional assessment is displayed
+PASS: Llama model loads and answers a follow-up question
+PASS: No application crash observed
+
+Total tests: 8
+Passed: 8
+Failed: 0
+
+Results are based on manual user verification.

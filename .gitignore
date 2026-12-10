@@ -1,0 +1,51 @@
+# Secrets and authentication
+.env
+.env.*
+!.env.example
+auth_info/
+*.pem
+*.key
+*.jks
+*.keystore
+local.properties
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+
+# Android and Gradle
+.gradle/
+.kotlin/
+build/
+.idea/
+*.iml
+*.apk
+*.aab
+
+# Local model files
+llama3_*.pte
+tokenizer.model
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+backups/
+
+# Benchmark photographs pending licence review
+android/app/src/debug/assets/
+
+# Binary assets pending redistribution review
+android/app/src/main/assets/
+android/app/libs/*.aar
+
+# Operating system
+.DS_Store
+Thumbs.db

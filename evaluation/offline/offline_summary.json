@@ -1,0 +1,8 @@
+{
+  "total_tests": 4,
+  "successful_tests": 4,
+  "failed_tests": 0,
+  "expected_food": "pizza",
+  "predicted_food": "pizza",
+  "recognition_correct": true
+}
