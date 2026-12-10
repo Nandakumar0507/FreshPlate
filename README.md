@@ -62,12 +62,21 @@ flowchart TD
 
 ## Repository Structure
 
-    android/       Android application source
-    backend/       Python backend and inference bridges
-    baileys/       WhatsApp integration
-    tests/         Functional test scripts
-    evaluation/    Selected evaluation summaries
-    docs/          Technical and setup documentation
+| Directory | Description |
+|---|---|
+| android/ | Android application source |
+| backend/ | Python backend and inference bridges |
+| baileys/ | WhatsApp integration |
+| datasets/ | Dataset resources and documentation |
+| demo/ | Demonstration videos |
+| docs/ | Technical and setup documentation |
+| evaluation/ | Experimental results and evidence |
+| licenses/ | Third-party licence information |
+| model_development/ | Model development resources |
+| models/ | Model assets and provenance |
+| nutrition/ | Nutrition database and mappings |
+| runtime/ | Runtime resources |
+| tests/ | Functional test scripts |
 
 ## Evaluation Results
 
@@ -127,14 +136,46 @@ recipient delivery latency.
 
 ## Installation
 
-See docs/SETUP.md for prerequisites and setup details.
+See [Setup Documentation](docs/SETUP.md) for
+prerequisites and installation instructions.
 
-Model binaries, benchmark photographs and selected
-third-party assets are excluded from Git tracking
-pending redistribution review.
+The tested APK, quantised Llama model, tokenizer,
+native runner and checksums are available through
+the published FreshPlate v1.0.0 GitHub Release.
 
-The tested APK and local model files are maintained
-separately in the academic submission package.
+### Release Downloads
+
+| Resource | Download |
+|---|---|
+| FreshPlate v1.0.0 | [Official Release](https://github.com/Nandakumar0507/FreshPlate/releases/tag/v1.0.0) |
+| Android APK | [Download APK](https://github.com/Nandakumar0507/FreshPlate/releases/download/v1.0.0/FreshPlate-v1.0-tested-debug.apk) |
+| Llama 3.2 1B model | [Download PTE](https://github.com/Nandakumar0507/FreshPlate/releases/download/v1.0.0/llama3_1B_kv_sdpa_xnn_qe_4_64_1024_embedding_4bit.pte) |
+| Tokenizer | [Download Tokenizer](https://github.com/Nandakumar0507/FreshPlate/releases/download/v1.0.0/tokenizer.model) |
+| Native Llama runner | [Download Runner](https://github.com/Nandakumar0507/FreshPlate/releases/download/v1.0.0/llama_main) |
+| SHA-256 checksums | [Download Checksums](https://github.com/Nandakumar0507/FreshPlate/releases/download/v1.0.0/SHA256SUMS.txt) |
+
+The APK is a tested academic debug build targeting
+ARM64 Android devices.
+
+The Llama model requires separate configuration
+as described in the setup documentation.
+
+To verify downloaded release files, run:
+
+    sha256sum -c SHA256SUMS.txt
+
+Third-party assets remain subject to their
+respective licences and redistribution conditions.
+
+## Demonstration Videos
+
+| Demonstration | Video |
+|---|---|
+| Standalone Android application | [Android APK Demo](demo/FreshPlate_APK_Demonstration.mp4) |
+| WhatsApp integration | [WhatsApp Demo](demo/FreshPlate_WhatsApp_Demonstration.mp4) |
+
+See [Demonstration Documentation](demo/README.md)
+for further details.
 
 ## Limitations
 
@@ -197,8 +238,10 @@ model training and export scripts are not included.
 The source snapshot does not independently reproduce
 the entire model training and conversion pipeline.
 
-Third-party model binaries and benchmark photographs
-require separate acquisition or authorised distribution.
+Selected model assets and benchmark resources are
+provided in the repository and release package.
+Additional third-party resources may require separate
+acquisition and remain subject to their licence terms.
 
 The Android source requires the corresponding model
 assets and runtime before a complete build is possible.
