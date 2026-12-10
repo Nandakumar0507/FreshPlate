@@ -1,0 +1,86 @@
+chicken biryani
+mutton biryani
+vegetable biryani
+egg biryani
+fish biryani
+pulao
+jeera rice
+plain rice
+fried rice
+curd rice
+lemon rice
+masala dosa
+plain dosa
+rava dosa
+idli
+vada
+uttapam
+upma
+pongal
+sambar
+rasam
+coconut chutney
+poha
+paratha
+aloo paratha
+chapati
+roti
+naan
+puri
+chole bhature
+pav bhaji
+vada pav
+samosa
+pakora
+butter chicken
+chicken curry
+chicken tikka
+tandoori chicken
+mutton curry
+fish curry
+fish fry
+egg curry
+paneer butter masala
+palak paneer
+paneer tikka
+dal tadka
+dal makhani
+rajma
+chana masala
+aloo gobi
+mixed vegetable curry
+khichdi
+curd
+gulab jamun
+jalebi
+kheer
+laddu
+pizza
+hamburger
+cheeseburger
+sandwich
+french fries
+pasta
+spaghetti
+noodles
+ramen
+sushi
+dumplings
+spring rolls
+fried chicken
+grilled chicken
+steak
+salad
+vegetable soup
+chicken soup
+omelette
+scrambled eggs
+boiled eggs
+pancakes
+waffles
+oatmeal
+toast
+bread
+cake
+ice cream
+fruit salad
