@@ -1,0 +1,77 @@
+{
+  "BIRYANI MUSCLE BUILDING": {
+    "status": "ok",
+    "answer": "Chicken biryani provides approximately 27.6% of the recommended daily protein intake, supporting muscle maintenance and growth. Adequate protein intake is essential for muscle protein synthesis, which is necessary for muscle gain.",
+    "model": "Llama 3.2 1B Instruct",
+    "runtime": "ExecuTorch",
+    "execution": "android",
+    "grounded": true,
+    "elapsed_seconds": 8.443,
+    "stats": {
+      "prompt_tokens": 190,
+      "generated_tokens": 42,
+      "model_load_start_ms": 1796829987045,
+      "model_load_end_ms": 1796829989689,
+      "inference_start_ms": 1796829989689,
+      "inference_end_ms": 1796829994784,
+      "prompt_eval_end_ms": 1796829990860,
+      "first_token_ms": 1796829990860,
+      "aggregate_sampling_time_ms": 16,
+      "SCALING_FACTOR_UNITS_PER_SECOND": 1000,
+      "model_load_seconds": 2.644,
+      "generation_seconds": 3.924,
+      "tokens_per_second": 10.703,
+      "model_rss_mib": 1100.019531
+    }
+  },
+  "PIZZA NUTRITION EXPLANATION": {
+    "status": "ok",
+    "answer": "This meal is a good source of protein, with 17.59 grams per serving, supporting muscle maintenance and growth. Moderate amounts of carbohydrates and fat are also present, with 44.89 grams of carbs and 18.84 grams of fat per serving. Overall, this meal provides a balanced mix of macronutrients, with a focus on protein and healthy fats.",
+    "model": "Llama 3.2 1B Instruct",
+    "runtime": "ExecuTorch",
+    "execution": "android",
+    "grounded": true,
+    "elapsed_seconds": 10.194,
+    "stats": {
+      "prompt_tokens": 183,
+      "generated_tokens": 76,
+      "model_load_start_ms": 1796829995582,
+      "model_load_end_ms": 1796829998479,
+      "inference_start_ms": 1796829998479,
+      "inference_end_ms": 1796830005095,
+      "prompt_eval_end_ms": 1796829999580,
+      "first_token_ms": 1796829999580,
+      "aggregate_sampling_time_ms": 16,
+      "SCALING_FACTOR_UNITS_PER_SECOND": 1000,
+      "model_load_seconds": 2.897,
+      "generation_seconds": 5.515,
+      "tokens_per_second": 13.781,
+      "model_rss_mib": 1099.003906
+    }
+  },
+  "GENERAL NUTRITION QUESTION": {
+    "status": "ok",
+    "answer": "Protein is essential for muscle maintenance and growth, as it builds and repairs muscle tissue. Adequate protein intake is necessary to support muscle function and overall health.",
+    "model": "Llama 3.2 1B Instruct",
+    "runtime": "ExecuTorch",
+    "execution": "android",
+    "grounded": false,
+    "elapsed_seconds": 6.983,
+    "stats": {
+      "prompt_tokens": 144,
+      "generated_tokens": 32,
+      "model_load_start_ms": 1796830005978,
+      "model_load_end_ms": 1796830008818,
+      "inference_start_ms": 1796830008818,
+      "inference_end_ms": 1796830012299,
+      "prompt_eval_end_ms": 1796830009747,
+      "first_token_ms": 1796830009747,
+      "aggregate_sampling_time_ms": 4,
+      "SCALING_FACTOR_UNITS_PER_SECOND": 1000,
+      "model_load_seconds": 2.84,
+      "generation_seconds": 2.552,
+      "tokens_per_second": 12.539,
+      "model_rss_mib": 1099.007812
+    }
+  }
+}

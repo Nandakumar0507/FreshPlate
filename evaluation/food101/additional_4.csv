@@ -1,0 +1,5 @@
+label,image,clip_top1,clip_ms,net_top1,net_top3,net_ms,clip_correct,net_correct,net_top3_correct
+"takoyaki","818257.jpg","gulab jamun",11418.299214,"takoyaki","takoyaki|pulled_pork_sandwich|bread_pudding",15.043593,false,true,true
+"tiramisu","893067.jpg","dal makhani",11423.374423,"creme_brulee","creme_brulee|tiramisu|beignets",15.592761,false,false,true
+"tuna_tartare","884242.jpg","steak",11300.509839,"filet_mignon","filet_mignon|peking_duck|steak",16.137291,false,false,false
+"waffles","901565.jpg","waffles",11324.68036,"waffles","waffles|pizza|escargots",15.604167,true,true,true

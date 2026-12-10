@@ -1,0 +1,102 @@
+label,mobileclip_exact_label,status,fdc_id,description,calories_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g
+apple_pie,False,candidate_requires_review,175012,"Pie, apple, prepared from recipe",265.0,2.4,37.1,12.5
+baby_back_ribs,False,unmapped,,,,,,
+baklava,False,unmapped,,,,,,
+beef_carpaccio,False,unmapped,,,,,,
+beef_tartare,False,unmapped,,,,,,
+beet_salad,False,unmapped,,,,,,
+beignets,False,unmapped,,,,,,
+bibimbap,False,unmapped,,,,,,
+bread_pudding,False,unmapped,,,,,,
+breakfast_burrito,False,candidate_requires_review,170787,"Fast foods, breakfast burrito, with egg, cheese, and sausage",277.0,11.1,22.97,15.63
+bruschetta,False,unmapped,,,,,,
+caesar_salad,False,unmapped,,,,,,
+cannoli,False,unmapped,,,,,,
+caprese_salad,False,unmapped,,,,,,
+carrot_cake,False,unmapped,,,,,,
+ceviche,False,unmapped,,,,,,
+cheese_plate,False,candidate_requires_review,167671,"CRACKER BARREL, macaroni n' cheese plate, from kid's menu",192.0,6.46,15.58,11.51
+cheesecake,False,candidate_requires_review,172711,"Cake, cheesecake, commercially prepared",321.0,5.5,25.5,22.5
+chicken_curry,True,unmapped,,,,,,
+chicken_quesadilla,False,candidate_requires_review,170765,"Fast foods, quesadilla, with chicken",294.0,15.05,24.04,15.25
+chicken_wings,False,unmapped,,,,,,
+chocolate_cake,False,candidate_requires_review,174933,"Cake, cherry fudge with chocolate frosting",264.0,2.4,38.0,12.5
+chocolate_mousse,False,candidate_requires_review,168777,"Desserts, mousse, chocolate, prepared-from-recipe",225.0,4.14,16.07,16.0
+churros,False,unmapped,,,,,,
+clam_chowder,False,candidate_requires_review,174556,"CAMPBELL'S CHUNKY, New England Clam Chowder",81.0,2.46,9.01,3.85
+club_sandwich,False,candidate_requires_review,170752,"Fast foods, grilled chicken, bacon and tomato club sandwich, with cheese, lettuce, and mayonnaise",220.0,17.19,19.87,8.05
+crab_cakes,False,candidate_requires_review,171967,"Crustaceans, crab, blue, crab cakes, home recipe",155.0,20.21,0.48,7.52
+creme_brulee,False,unmapped,,,,,,
+croque_madame,False,unmapped,,,,,,
+cup_cakes,False,unmapped,,,,,,
+deviled_eggs,False,unmapped,,,,,,
+donuts,False,unmapped,,,,,,
+dumplings,True,candidate_requires_review,173488,"Babyfood, dinner, vegetables and dumplings and beef, junior",48.0,2.1,8.0,0.8
+edamame,False,unmapped,,,,,,
+eggs_benedict,False,unmapped,,,,,,
+escargots,False,unmapped,,,,,,
+falafel,False,candidate_requires_review,172455,"Falafel, home-prepared",333.0,13.31,31.84,17.8
+filet_mignon,False,unmapped,,,,,,
+fish_and_chips,False,unmapped,,,,,,
+foie_gras,False,unmapped,,,,,,
+french_fries,True,candidate_requires_review,167672,"DENNY'S, french fries",282.0,3.41,35.2,14.13
+french_onion_soup,False,unmapped,,,,,,
+french_toast,False,candidate_requires_review,172035,"Fast foods, french toast sticks",340.0,6.0,41.21,17.74
+fried_calamari,False,unmapped,,,,,,
+fried_rice,True,candidate_requires_review,167668,"Restaurant, Chinese, fried rice, without meat",174.0,4.05,32.79,2.96
+frozen_yogurt,False,unmapped,,,,,,
+garlic_bread,False,unmapped,,,,,,
+gnocchi,False,unmapped,,,,,,
+greek_salad,False,unmapped,,,,,,
+grilled_cheese_sandwich,False,candidate_requires_review,170752,"Fast foods, grilled chicken, bacon and tomato club sandwich, with cheese, lettuce, and mayonnaise",220.0,17.19,19.87,8.05
+grilled_salmon,False,unmapped,,,,,,
+guacamole,False,unmapped,,,,,,
+gyoza,False,unmapped,,,,,,
+hamburger,True,existing_reference,170717,"McDONALD'S, Hamburger",264.0,12.92,30.28,10.09
+hot_and_sour_soup,False,candidate_requires_review,174808,"Soup, hot and sour, Chinese restaurant",39.0,2.58,4.35,1.21
+hot_dog,False,candidate_requires_review,168560,"Pickle relish, hot dog",91.0,1.5,23.35,0.46
+huevos_rancheros,False,unmapped,,,,,,
+hummus,False,candidate_requires_review,174289,"Hummus, commercial",237.0,7.78,15.0,17.82
+ice_cream,True,existing_reference,167575,Ice cream sandwich,207.0,3.5,23.6,11.0
+lasagna,False,candidate_requires_review,169851,"OLIVE GARDEN, lasagna classico",184.0,11.28,10.33,10.84
+lobster_bisque,False,unmapped,,,,,,
+lobster_roll_sandwich,False,unmapped,,,,,,
+macaroni_and_cheese,False,candidate_requires_review,172259,"Babyfood, macaroni and cheese, toddler",82.0,3.5,11.2,2.6
+macarons,False,unmapped,,,,,,
+miso_soup,False,unmapped,,,,,,
+mussels,False,unmapped,,,,,,
+nachos,False,candidate_requires_review,170336,"TACO BELL, Nachos",350.0,4.32,34.91,21.5
+omelette,True,existing_reference,172185,,154.0,10.57,0.64,11.66
+onion_rings,False,candidate_requires_review,169844,"DENNY'S, onion rings",385.0,5.29,41.05,22.23
+oysters,False,unmapped,,,,,,
+pad_thai,False,unmapped,,,,,,
+paella,False,unmapped,,,,,,
+pancakes,True,candidate_requires_review,170092,Potato pancakes,268.0,6.08,27.81,14.76
+panna_cotta,False,unmapped,,,,,,
+peking_duck,False,unmapped,,,,,,
+pho,False,unmapped,,,,,,
+pizza,True,existing_reference,172041,"PIZZA HUT 12"" Cheese Pizza, Pan Crust",280.0,11.73,29.93,12.56
+pork_chop,False,unmapped,,,,,,
+poutine,False,unmapped,,,,,,
+prime_rib,False,unmapped,,,,,,
+pulled_pork_sandwich,False,unmapped,,,,,,
+ramen,True,unmapped,,,,,,
+ravioli,False,unmapped,,,,,,
+red_velvet_cake,False,unmapped,,,,,,
+risotto,False,unmapped,,,,,,
+samosa,True,unmapped,,,,,,
+sashimi,False,unmapped,,,,,,
+scallops,False,unmapped,,,,,,
+seaweed_salad,False,unmapped,,,,,,
+shrimp_and_grits,False,unmapped,,,,,,
+spaghetti_bolognese,False,unmapped,,,,,,
+spaghetti_carbonara,False,unmapped,,,,,,
+spring_rolls,True,unmapped,,,,,,
+steak,True,candidate_requires_review,167673,"DENNY'S, top sirloin steak",182.0,28.9,0.14,7.34
+strawberry_shortcake,False,unmapped,,,,,,
+sushi,True,unmapped,,,,,,
+tacos,False,unmapped,,,,,,
+takoyaki,False,unmapped,,,,,,
+tiramisu,False,unmapped,,,,,,
+tuna_tartare,False,unmapped,,,,,,
+waffles,True,candidate_requires_review,175039,"Waffles, plain, prepared from recipe",291.0,7.9,32.9,14.1

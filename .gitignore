@@ -49,3 +49,12 @@ android/app/libs/*.aar
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Pending third-party redistribution review
+/nutrition/usda_nutrition.db
+/models/*.pte
+/models/*.tflite
+/models/*.bin
+/models/*.safetensors
+/datasets/food101/images/
+/datasets/benchmark/images/

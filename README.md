@@ -171,3 +171,42 @@ Third-party software, models and datasets retain
 their respective licences and usage conditions.
 
 See THIRD_PARTY_NOTICES.md for attribution details.
+
+
+## Additional submission resources
+
+| Resource | Location |
+|---|---|
+| Dataset documentation | [datasets](datasets/) |
+| Benchmark image manifest | [Manifest](datasets/benchmark/test_image_manifest.csv) |
+| Model provenance | [Provenance](models/PROVENANCE.md) |
+| Model checksums | [Model manifest](models/model_asset_manifest.csv) |
+| Nutrition database and mappings | [nutrition](nutrition/) |
+| Nutrition development history | [Development](nutrition/development/) |
+| Nutrition validation | [Validation](nutrition/validation/) |
+| Experimental evidence | [evaluation](evaluation/) |
+| Third-party licences | [licenses](licenses/) |
+| APK information | [APK documentation](docs/APK_RELEASE.md) |
+| Demonstration videos | [demo](demo/) |
+
+### Reproducibility limitations
+
+The complete Food101 image dataset and original custom
+model training and export scripts are not included.
+
+The source snapshot does not independently reproduce
+the entire model training and conversion pipeline.
+
+Third-party model binaries and benchmark photographs
+require separate acquisition or authorised distribution.
+
+The Android source requires the corresponding model
+assets and runtime before a complete build is possible.
+
+### Research use
+
+FreshPlate is a non-commercial academic research
+prototype. Nutritional assessments are approximate
+and are not clinical measurements.
+
+Apple Machine Learning Research Model is licensed under the Apple Machine Learning Research Model License Agreement.

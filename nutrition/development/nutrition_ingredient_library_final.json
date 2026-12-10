@@ -1,0 +1,642 @@
+{
+  "paneer": {
+    "status": "reviewed_reference",
+    "fdc_id": 172223,
+    "description": "Cheese, fresh, queso fresco",
+    "per_100g": {
+      "calories_kcal": 299.0,
+      "protein_g": 18.09,
+      "carbohydrates_g": 2.98,
+      "fat_g": 23.82
+    },
+    "notes": "Queso fresco substitute; not nutritionally identical to paneer."
+  },
+  "cream": {
+    "status": "reviewed_reference",
+    "fdc_id": 170859,
+    "description": "Cream, fluid, heavy whipping",
+    "per_100g": {
+      "calories_kcal": 340.0,
+      "protein_g": 2.84,
+      "carbohydrates_g": 2.84,
+      "fat_g": 36.08
+    },
+    "notes": "Heavy whipping cream; not light cream or milk."
+  },
+  "butter": {
+    "status": "reviewed_reference",
+    "fdc_id": 173430,
+    "description": "Butter, without salt",
+    "per_100g": {
+      "calories_kcal": 717.0,
+      "protein_g": 0.85,
+      "carbohydrates_g": 0.06,
+      "fat_g": 81.11
+    }
+  },
+  "ghee": {
+    "status": "reviewed_reference",
+    "fdc_id": 171314,
+    "description": "Butter, Clarified butter (ghee)",
+    "per_100g": {
+      "calories_kcal": 900.0,
+      "protein_g": 0.0,
+      "carbohydrates_g": 0.0,
+      "fat_g": 100.0
+    },
+    "notes": "Clarified butter; calorie-dense cooking fat."
+  },
+  "chicken": {
+    "status": "previously_verified",
+    "fdc_id": 171477,
+    "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "per_100g": {
+      "calories_kcal": 165.0,
+      "protein_g": 31.02,
+      "carbohydrates_g": 0.0,
+      "fat_g": 3.57
+    }
+  },
+  "lamb": {
+    "status": "reviewed_reference",
+    "fdc_id": 172544,
+    "description": "Lamb, ground, cooked, broiled",
+    "per_100g": {
+      "calories_kcal": 283.0,
+      "protein_g": 24.75,
+      "carbohydrates_g": 0.0,
+      "fat_g": 19.65
+    }
+  },
+  "beef": {
+    "status": "reviewed_reference",
+    "fdc_id": 171794,
+    "description": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned",
+    "per_100g": {
+      "calories_kcal": 230.0,
+      "protein_g": 28.45,
+      "carbohydrates_g": 0.0,
+      "fat_g": 12.04
+    },
+    "notes": "Cooked ground beef; suitable for minced-beef recipes."
+  },
+  "pork": {
+    "status": "reviewed_reference",
+    "fdc_id": 168233,
+    "description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted",
+    "per_100g": {
+      "calories_kcal": 209.0,
+      "protein_g": 28.62,
+      "carbohydrates_g": 0.0,
+      "fat_g": 9.63
+    },
+    "notes": "Roasted pork loin; other pork cuts may differ."
+  },
+  "duck": {
+    "status": "reviewed_reference",
+    "fdc_id": 172411,
+    "description": "Duck, domesticated, meat only, cooked, roasted",
+    "per_100g": {
+      "calories_kcal": 201.0,
+      "protein_g": 23.48,
+      "carbohydrates_g": 0.0,
+      "fat_g": 11.2
+    }
+  },
+  "fish": {
+    "status": "reviewed_reference",
+    "fdc_id": 171956,
+    "description": "Fish, cod, Atlantic, cooked, dry heat",
+    "per_100g": {
+      "calories_kcal": 105.0,
+      "protein_g": 22.83,
+      "carbohydrates_g": 0.0,
+      "fat_g": 0.86
+    }
+  },
+  "shrimp": {
+    "status": "reviewed_reference",
+    "fdc_id": 175180,
+    "description": "Crustaceans, shrimp, cooked",
+    "per_100g": {
+      "calories_kcal": 99.0,
+      "protein_g": 23.98,
+      "carbohydrates_g": 0.2,
+      "fat_g": 0.28
+    }
+  },
+  "squid": {
+    "status": "reviewed_reference",
+    "fdc_id": 171982,
+    "description": "Mollusks, squid, mixed species, cooked, fried",
+    "per_100g": {
+      "calories_kcal": 175.0,
+      "protein_g": 17.94,
+      "carbohydrates_g": 7.79,
+      "fat_g": 7.48
+    },
+    "notes": "Fried squid only."
+  },
+  "scallops": {
+    "status": "reviewed_reference",
+    "fdc_id": 174221,
+    "description": "Mollusks, scallop, mixed species, cooked, breaded and fried",
+    "per_100g": {
+      "calories_kcal": 216.0,
+      "protein_g": 18.07,
+      "carbohydrates_g": 10.13,
+      "fat_g": 10.94
+    },
+    "notes": "Breaded and fried scallops only."
+  },
+  "mussels": {
+    "status": "reviewed_reference",
+    "fdc_id": 174217,
+    "description": "Mollusks, mussel, blue, cooked, moist heat",
+    "per_100g": {
+      "calories_kcal": 172.0,
+      "protein_g": 23.8,
+      "carbohydrates_g": 7.39,
+      "fat_g": 4.48
+    },
+    "notes": "Cooked blue mussels."
+  },
+  "oysters": {
+    "status": "reviewed_reference",
+    "fdc_id": 174219,
+    "description": "Mollusks, oyster, Pacific, raw",
+    "per_100g": {
+      "calories_kcal": 81.0,
+      "protein_g": 9.45,
+      "carbohydrates_g": 4.95,
+      "fat_g": 2.3
+    },
+    "notes": "Raw Pacific oysters only; not a cooked-oyster reference."
+  },
+  "lobster": {
+    "status": "reviewed_reference",
+    "fdc_id": 174209,
+    "description": "Crustaceans, lobster, northern, cooked, moist heat",
+    "per_100g": {
+      "calories_kcal": 89.0,
+      "protein_g": 19.0,
+      "carbohydrates_g": 0.0,
+      "fat_g": 0.86
+    }
+  },
+  "tuna": {
+    "status": "reviewed_reference",
+    "fdc_id": 175159,
+    "description": "Fish, tuna, fresh, yellowfin, raw",
+    "per_100g": {
+      "calories_kcal": 109.0,
+      "protein_g": 24.4,
+      "carbohydrates_g": 0.0,
+      "fat_g": 0.49
+    }
+  },
+  "rice": {
+    "status": "previously_verified",
+    "fdc_id": 169712,
+    "description": "Rice, white, steamed, Chinese restaurant",
+    "per_100g": {
+      "calories_kcal": 151.0,
+      "protein_g": 3.2,
+      "carbohydrates_g": 33.88,
+      "fat_g": 0.27
+    }
+  },
+  "rice_flour": {
+    "status": "reviewed_reference",
+    "fdc_id": 169714,
+    "description": "Rice flour, white, unenriched",
+    "per_100g": {
+      "calories_kcal": 366.0,
+      "protein_g": 5.95,
+      "carbohydrates_g": 80.13,
+      "fat_g": 1.42
+    },
+    "notes": "Dry rice flour; measure dry ingredient weight."
+  },
+  "semolina": {
+    "status": "reviewed_reference",
+    "fdc_id": 168933,
+    "description": "Semolina, unenriched",
+    "per_100g": {
+      "calories_kcal": 360.0,
+      "protein_g": 12.68,
+      "carbohydrates_g": 72.83,
+      "fat_g": 1.05
+    },
+    "notes": "Dry semolina; measure dry ingredient weight."
+  },
+  "oats": {
+    "status": "reviewed_reference",
+    "fdc_id": 173904,
+    "description": "Cereals, oats, regular and quick, not fortified, dry",
+    "per_100g": {
+      "calories_kcal": 379.0,
+      "protein_g": 13.15,
+      "carbohydrates_g": 67.7,
+      "fat_g": 6.52
+    }
+  },
+  "wheat_flour": {
+    "status": "previously_verified",
+    "fdc_id": 168893,
+    "description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",
+    "per_100g": {
+      "calories_kcal": 340.0,
+      "protein_g": 13.21,
+      "carbohydrates_g": 71.97,
+      "fat_g": 2.5
+    }
+  },
+  "bread": {
+    "status": "reviewed_reference",
+    "fdc_id": 167532,
+    "description": "Bread, white wheat",
+    "per_100g": {
+      "calories_kcal": 238.0,
+      "protein_g": 10.66,
+      "carbohydrates_g": 43.91,
+      "fat_g": 2.15
+    }
+  },
+  "potato": {
+    "status": "previously_verified",
+    "fdc_id": 170114,
+    "description": "Potatoes, boiled, cooked in skin, flesh, with salt",
+    "per_100g": {
+      "calories_kcal": 87.0,
+      "protein_g": 1.87,
+      "carbohydrates_g": 20.13,
+      "fat_g": 0.1
+    }
+  },
+  "sweet_potato": {
+    "status": "reviewed_reference",
+    "fdc_id": 168484,
+    "description": "Sweet potato, cooked, boiled, without skin",
+    "per_100g": {
+      "calories_kcal": 76.0,
+      "protein_g": 1.37,
+      "carbohydrates_g": 17.72,
+      "fat_g": 0.14
+    },
+    "notes": "Cooked, boiled sweet potato without skin."
+  },
+  "chickpeas": {
+    "status": "previously_verified",
+    "fdc_id": 173799,
+    "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt",
+    "per_100g": {
+      "calories_kcal": 164.0,
+      "protein_g": 8.86,
+      "carbohydrates_g": 27.42,
+      "fat_g": 2.59
+    }
+  },
+  "lentils": {
+    "status": "previously_verified",
+    "fdc_id": 172421,
+    "description": "Lentils, mature seeds, cooked, boiled, without salt",
+    "per_100g": {
+      "calories_kcal": 116.0,
+      "protein_g": 9.02,
+      "carbohydrates_g": 20.13,
+      "fat_g": 0.38
+    }
+  },
+  "black_gram": {
+    "status": "reviewed_reference",
+    "fdc_id": 172427,
+    "description": "Mungo beans, mature seeds, cooked, boiled, without salt",
+    "per_100g": {
+      "calories_kcal": 105.0,
+      "protein_g": 7.54,
+      "carbohydrates_g": 18.34,
+      "fat_g": 0.55
+    },
+    "notes": "Cooked mungo beans; suitable for urad dal recipes."
+  },
+  "kidney_beans": {
+    "status": "previously_verified",
+    "fdc_id": 175194,
+    "description": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+    "per_100g": {
+      "calories_kcal": 127.0,
+      "protein_g": 8.67,
+      "carbohydrates_g": 22.8,
+      "fat_g": 0.5
+    }
+  },
+  "green_peas": {
+    "status": "previously_verified",
+    "fdc_id": 170420,
+    "description": "Peas, green, cooked, boiled, drained, without salt",
+    "per_100g": {
+      "calories_kcal": 84.0,
+      "protein_g": 5.36,
+      "carbohydrates_g": 15.63,
+      "fat_g": 0.22
+    }
+  },
+  "tomato": {
+    "status": "previously_verified",
+    "fdc_id": 170050,
+    "description": "Tomatoes, red, ripe, cooked",
+    "per_100g": {
+      "calories_kcal": 18.0,
+      "protein_g": 0.95,
+      "carbohydrates_g": 4.01,
+      "fat_g": 0.11
+    }
+  },
+  "onion": {
+    "status": "previously_verified",
+    "fdc_id": 170000,
+    "description": "Onions, raw",
+    "per_100g": {
+      "calories_kcal": 40.0,
+      "protein_g": 1.1,
+      "carbohydrates_g": 9.34,
+      "fat_g": 0.1
+    }
+  },
+  "carrots": {
+    "status": "previously_verified",
+    "fdc_id": 170394,
+    "description": "Carrots, cooked, boiled, drained, without salt",
+    "per_100g": {
+      "calories_kcal": 35.0,
+      "protein_g": 0.76,
+      "carbohydrates_g": 8.22,
+      "fat_g": 0.18
+    }
+  },
+  "spinach": {
+    "status": "previously_verified",
+    "fdc_id": 168463,
+    "description": "Spinach, cooked, boiled, drained, without salt",
+    "per_100g": {
+      "calories_kcal": 23.0,
+      "protein_g": 2.97,
+      "carbohydrates_g": 3.75,
+      "fat_g": 0.26
+    }
+  },
+  "cauliflower": {
+    "status": "previously_verified",
+    "fdc_id": 170397,
+    "description": "Cauliflower, cooked, boiled, drained, without salt",
+    "per_100g": {
+      "calories_kcal": 23.0,
+      "protein_g": 1.84,
+      "carbohydrates_g": 4.11,
+      "fat_g": 0.45
+    }
+  },
+  "cabbage": {
+    "status": "reviewed_reference",
+    "fdc_id": 169976,
+    "description": "Cabbage, cooked, boiled, drained, without salt",
+    "per_100g": {
+      "calories_kcal": 23.0,
+      "protein_g": 1.27,
+      "carbohydrates_g": 5.51,
+      "fat_g": 0.06
+    },
+    "notes": "Cooked, boiled cabbage."
+  },
+  "beetroot": {
+    "status": "reviewed_reference",
+    "fdc_id": 169146,
+    "description": "Beets, cooked, boiled, drained",
+    "per_100g": {
+      "calories_kcal": 44.0,
+      "protein_g": 1.68,
+      "carbohydrates_g": 9.96,
+      "fat_g": 0.18
+    },
+    "notes": "Cooked, boiled beetroot."
+  },
+  "cucumber": {
+    "status": "reviewed_reference",
+    "fdc_id": 168409,
+    "description": "Cucumber, with peel, raw",
+    "per_100g": {
+      "calories_kcal": 15.0,
+      "protein_g": 0.65,
+      "carbohydrates_g": 3.63,
+      "fat_g": 0.11
+    },
+    "notes": "Raw cucumber with peel."
+  },
+  "lettuce": {
+    "status": "reviewed_reference",
+    "fdc_id": 169249,
+    "description": "Lettuce, green leaf, raw",
+    "per_100g": {
+      "calories_kcal": 15.0,
+      "protein_g": 1.36,
+      "carbohydrates_g": 2.87,
+      "fat_g": 0.15
+    },
+    "notes": "Raw green-leaf lettuce."
+  },
+  "avocado": {
+    "status": "reviewed_reference",
+    "fdc_id": 171705,
+    "description": "Avocados, raw, all commercial varieties",
+    "per_100g": {
+      "calories_kcal": 160.0,
+      "protein_g": 2.0,
+      "carbohydrates_g": 8.53,
+      "fat_g": 14.66
+    }
+  },
+  "coconut": {
+    "status": "reviewed_reference",
+    "fdc_id": 170169,
+    "description": "Nuts, coconut meat, raw",
+    "per_100g": {
+      "calories_kcal": 354.0,
+      "protein_g": 3.33,
+      "carbohydrates_g": 15.23,
+      "fat_g": 33.49
+    }
+  },
+  "mushrooms": {
+    "status": "reviewed_reference",
+    "fdc_id": 169252,
+    "description": "Mushrooms, white, cooked, boiled, drained, without salt",
+    "per_100g": {
+      "calories_kcal": 28.0,
+      "protein_g": 2.17,
+      "carbohydrates_g": 5.29,
+      "fat_g": 0.47
+    }
+  },
+  "egg": {
+    "status": "previously_verified",
+    "fdc_id": 172185,
+    "description": "Egg, whole, cooked, omelet",
+    "per_100g": {
+      "calories_kcal": 154.0,
+      "protein_g": 10.57,
+      "carbohydrates_g": 0.64,
+      "fat_g": 11.66
+    }
+  },
+  "milk": {
+    "status": "previously_verified",
+    "fdc_id": 172217,
+    "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+    "per_100g": {
+      "calories_kcal": 61.0,
+      "protein_g": 3.15,
+      "carbohydrates_g": 4.78,
+      "fat_g": 3.27
+    }
+  },
+  "yogurt": {
+    "status": "previously_verified",
+    "fdc_id": 171284,
+    "description": "Yogurt, plain, whole milk",
+    "per_100g": {
+      "calories_kcal": 61.0,
+      "protein_g": 3.47,
+      "carbohydrates_g": 4.66,
+      "fat_g": 3.25
+    }
+  },
+  "cheddar": {
+    "status": "reviewed_reference",
+    "fdc_id": 173414,
+    "description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+    "per_100g": {
+      "calories_kcal": 403.0,
+      "protein_g": 22.87,
+      "carbohydrates_g": 3.37,
+      "fat_g": 33.31
+    }
+  },
+  "mozzarella": {
+    "status": "reviewed_reference",
+    "fdc_id": 170845,
+    "description": "Cheese, mozzarella, whole milk",
+    "per_100g": {
+      "calories_kcal": 299.0,
+      "protein_g": 22.17,
+      "carbohydrates_g": 2.4,
+      "fat_g": 22.14
+    },
+    "notes": "Whole-milk mozzarella."
+  },
+  "sugar": {
+    "status": "reviewed_reference",
+    "fdc_id": 169655,
+    "description": "Sugars, granulated",
+    "per_100g": {
+      "calories_kcal": 387.0,
+      "protein_g": 0.0,
+      "carbohydrates_g": 99.98,
+      "fat_g": 0.0
+    }
+  },
+  "honey": {
+    "status": "reviewed_reference",
+    "fdc_id": 169640,
+    "description": "Honey",
+    "per_100g": {
+      "calories_kcal": 304.0,
+      "protein_g": 0.3,
+      "carbohydrates_g": 82.4,
+      "fat_g": 0.0
+    },
+    "notes": "Honey; quantity must be included in recipe calculations."
+  },
+  "chocolate": {
+    "status": "reviewed_reference",
+    "fdc_id": 170272,
+    "description": "Chocolate, dark, 60-69% cacao solids",
+    "per_100g": {
+      "calories_kcal": 579.0,
+      "protein_g": 6.12,
+      "carbohydrates_g": 52.42,
+      "fat_g": 38.31
+    },
+    "notes": "Dark chocolate containing 60-69% cacao."
+  },
+  "cocoa": {
+    "status": "reviewed_reference",
+    "fdc_id": 169593,
+    "description": "Cocoa, dry powder, unsweetened",
+    "per_100g": {
+      "calories_kcal": 228.0,
+      "protein_g": 19.6,
+      "carbohydrates_g": 57.9,
+      "fat_g": 13.7
+    },
+    "notes": "Unsweetened cocoa powder; carbohydrates include fiber."
+  },
+  "strawberries": {
+    "status": "reviewed_reference",
+    "fdc_id": 167762,
+    "description": "Strawberries, raw",
+    "per_100g": {
+      "calories_kcal": 32.0,
+      "protein_g": 0.67,
+      "carbohydrates_g": 7.68,
+      "fat_g": 0.3
+    },
+    "notes": "Raw strawberries."
+  },
+  "banana": {
+    "status": "reviewed_reference",
+    "fdc_id": 173944,
+    "description": "Bananas, raw",
+    "per_100g": {
+      "calories_kcal": 89.0,
+      "protein_g": 1.09,
+      "carbohydrates_g": 22.84,
+      "fat_g": 0.33
+    },
+    "notes": "Raw banana."
+  },
+  "apple": {
+    "status": "reviewed_reference",
+    "fdc_id": 171688,
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "per_100g": {
+      "calories_kcal": 52.0,
+      "protein_g": 0.26,
+      "carbohydrates_g": 13.81,
+      "fat_g": 0.17
+    },
+    "notes": "Raw apple with skin."
+  },
+  "lemon_juice": {
+    "status": "previously_verified",
+    "fdc_id": 167747,
+    "description": "Lemon juice, raw",
+    "per_100g": {
+      "calories_kcal": 22.0,
+      "protein_g": 0.35,
+      "carbohydrates_g": 6.9,
+      "fat_g": 0.24
+    }
+  },
+  "vegetable_oil": {
+    "status": "previously_verified",
+    "fdc_id": 172370,
+    "description": "Oil, vegetable, soybean, refined",
+    "per_100g": {
+      "calories_kcal": 884.0,
+      "protein_g": 0.0,
+      "carbohydrates_g": 0.0,
+      "fat_g": 100.0
+    }
+  }
+}

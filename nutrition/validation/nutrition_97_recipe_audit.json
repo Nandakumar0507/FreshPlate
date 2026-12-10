@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "total_recipes": 97,
+  "known_issue_count": 43,
+  "foods": {
+    "baby back ribs": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Boneless pork loin substituted for bone-in pork ribs.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 280,
+      "estimated_calories_kcal": 527.8,
+      "approved": false
+    },
+    "baklava": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 145,
+      "estimated_calories_kcal": 608.8,
+      "approved": false
+    },
+    "beef carpaccio": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked beef reference used for raw beef.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 135,
+      "estimated_calories_kcal": 344.7,
+      "approved": false
+    },
+    "beef tartare": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked beef and cooked egg references used for raw preparation.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 175,
+      "estimated_calories_kcal": 345.5,
+      "approved": false
+    },
+    "beet salad": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 205,
+      "estimated_calories_kcal": 161.2,
+      "approved": false
+    },
+    "beignets": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Frying oil absorption unverified.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 163,
+      "estimated_calories_kcal": 538.3,
+      "approved": false
+    },
+    "bibimbap": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 6,
+      "ingredient_weight_grams": 432,
+      "estimated_calories_kcal": 684.0,
+      "approved": false
+    },
+    "bread pudding": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 300,
+      "estimated_calories_kcal": 522.0,
+      "approved": false
+    },
+    "bruschetta": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 202,
+      "estimated_calories_kcal": 338.3,
+      "approved": false
+    },
+    "butter chicken": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 330,
+      "estimated_calories_kcal": 523.8,
+      "approved": false
+    },
+    "caesar salad": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 208,
+      "estimated_calories_kcal": 362.7,
+      "approved": false
+    },
+    "cake": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 190,
+      "estimated_calories_kcal": 696.5,
+      "approved": false
+    },
+    "cannoli": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 185,
+      "estimated_calories_kcal": 681.3,
+      "approved": false
+    },
+    "caprese salad": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 242,
+      "estimated_calories_kcal": 456.6,
+      "approved": false
+    },
+    "carrot cake": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 250,
+      "estimated_calories_kcal": 704.0,
+      "approved": false
+    },
+    "ceviche": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked fish reference used for acid-marinated fish.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 255,
+      "estimated_calories_kcal": 177.2,
+      "approved": false
+    },
+    "cheese plate": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 160,
+      "estimated_calories_kcal": 412.1,
+      "approved": false
+    },
+    "chicken tikka": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 225,
+      "estimated_calories_kcal": 396.4,
+      "approved": false
+    },
+    "chole bhature": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked chickpeas and flour-based fried bread need yield and oil review.",
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 375,
+      "estimated_calories_kcal": 848.4,
+      "approved": false
+    },
+    "churros": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Frying oil absorption unverified.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 137,
+      "estimated_calories_kcal": 601.9,
+      "approved": false
+    },
+    "coconut chutney": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 105,
+      "estimated_calories_kcal": 295.6,
+      "approved": false
+    },
+    "creme brulee": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 200,
+      "estimated_calories_kcal": 615.1,
+      "approved": false
+    },
+    "croque madame": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 215,
+      "estimated_calories_kcal": 611.6,
+      "approved": false
+    },
+    "cup cakes": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 170,
+      "estimated_calories_kcal": 647.1,
+      "approved": false
+    },
+    "dal makhani": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked mungo beans used as a proxy for whole black gram.",
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 320,
+      "estimated_calories_kcal": 408.4,
+      "approved": false
+    },
+    "deviled eggs": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 145,
+      "estimated_calories_kcal": 314.2,
+      "approved": false
+    },
+    "donuts": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Frying oil absorption unverified.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 167,
+      "estimated_calories_kcal": 606.3,
+      "approved": false
+    },
+    "dumplings": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 195,
+      "estimated_calories_kcal": 422.1,
+      "approved": false
+    },
+    "eggs benedict": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 245,
+      "estimated_calories_kcal": 576.4,
+      "approved": false
+    },
+    "escargots": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Mushrooms substituted for snails.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 155,
+      "estimated_calories_kcal": 299.6,
+      "approved": false
+    },
+    "fish and chips": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 418,
+      "estimated_calories_kcal": 718.6,
+      "approved": false
+    },
+    "fish biryani": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 415,
+      "estimated_calories_kcal": 574.6,
+      "approved": false
+    },
+    "fish curry": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 357,
+      "estimated_calories_kcal": 438.2,
+      "approved": false
+    },
+    "french onion soup": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 272,
+      "estimated_calories_kcal": 378.1,
+      "approved": false
+    },
+    "fried calamari": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Fried squid reference already includes frying; added oil and flour may double-count.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 215,
+      "estimated_calories_kcal": 504.9,
+      "approved": false
+    },
+    "gnocchi": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 240,
+      "estimated_calories_kcal": 467.8,
+      "approved": false
+    },
+    "greek salad": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Queso fresco substituted for feta.",
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 330,
+      "estimated_calories_kcal": 362.6,
+      "approved": false
+    },
+    "grilled cheese sandwich": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 180,
+      "estimated_calories_kcal": 607.5,
+      "approved": false
+    },
+    "guacamole": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 215,
+      "estimated_calories_kcal": 243.6,
+      "approved": false
+    },
+    "gulab jamun": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Whole milk substituted for milk solids.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 142,
+      "estimated_calories_kcal": 462.3,
+      "approved": false
+    },
+    "gyoza": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 203,
+      "estimated_calories_kcal": 470.4,
+      "approved": false
+    },
+    "hot dog": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Roasted pork substituted for frankfurter.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 205,
+      "estimated_calories_kcal": 405.3,
+      "approved": false
+    },
+    "huevos rancheros": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 307,
+      "estimated_calories_kcal": 459.5,
+      "approved": false
+    },
+    "idli": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked black gram substituted for dry fermented batter ingredients.",
+      "ingredient_count": 2,
+      "ingredient_weight_grams": 110,
+      "estimated_calories_kcal": 285.1,
+      "approved": false
+    },
+    "jalebi": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Frying and sugar-syrup absorption unverified.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 148,
+      "estimated_calories_kcal": 631.7,
+      "approved": false
+    },
+    "laddu": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 135,
+      "estimated_calories_kcal": 620.1,
+      "approved": false
+    },
+    "lobster bisque": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Stock and preparation yield omitted.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 255,
+      "estimated_calories_kcal": 495.4,
+      "approved": false
+    },
+    "lobster roll sandwich": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 235,
+      "estimated_calories_kcal": 468.9,
+      "approved": false
+    },
+    "macarons": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Almond flour omitted.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 125,
+      "estimated_calories_kcal": 450.2,
+      "approved": false
+    },
+    "masala dosa": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked black gram substituted for dry fermented batter ingredients.",
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 275,
+      "estimated_calories_kcal": 558.8,
+      "approved": false
+    },
+    "miso soup": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Miso paste omitted.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 93,
+      "estimated_calories_kcal": 55.3,
+      "approved": false
+    },
+    "mussels": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 222,
+      "estimated_calories_kcal": 407.6,
+      "approved": false
+    },
+    "mutton biryani": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 435,
+      "estimated_calories_kcal": 856.1,
+      "approved": false
+    },
+    "mutton curry": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 340,
+      "estimated_calories_kcal": 655.9,
+      "approved": false
+    },
+    "oatmeal": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 275,
+      "estimated_calories_kcal": 324.9,
+      "approved": false
+    },
+    "oysters": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Raw oysters reference; cooking state must match.",
+      "ingredient_count": 2,
+      "ingredient_weight_grams": 135,
+      "estimated_calories_kcal": 100.5,
+      "approved": false
+    },
+    "pad thai": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked rice substituted for rice noodles.",
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 375,
+      "estimated_calories_kcal": 587.0,
+      "approved": false
+    },
+    "paella": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 402,
+      "estimated_calories_kcal": 587.4,
+      "approved": false
+    },
+    "pakora": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked chickpeas substituted for chickpea flour.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 220,
+      "estimated_calories_kcal": 359.4,
+      "approved": false
+    },
+    "palak paneer": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 372,
+      "estimated_calories_kcal": 496.8,
+      "approved": false
+    },
+    "paneer butter masala": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 335,
+      "estimated_calories_kcal": 696.1,
+      "approved": false
+    },
+    "paneer tikka": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 252,
+      "estimated_calories_kcal": 625.9,
+      "approved": false
+    },
+    "panna cotta": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Gelatin omitted.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 225,
+      "estimated_calories_kcal": 600.1,
+      "approved": false
+    },
+    "pav bhaji": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 6,
+      "ingredient_weight_grams": 435,
+      "estimated_calories_kcal": 537.8,
+      "approved": false
+    },
+    "peking duck": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 250,
+      "estimated_calories_kcal": 542.0,
+      "approved": false
+    },
+    "pho": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked rice substituted for rice noodles.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 265,
+      "estimated_calories_kcal": 440.3,
+      "approved": false
+    },
+    "plain dosa": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked black gram substituted for dry fermented batter ingredients.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 142,
+      "estimated_calories_kcal": 464.4,
+      "approved": false
+    },
+    "poha": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked rice substituted for flattened rice.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 287,
+      "estimated_calories_kcal": 444.1,
+      "approved": false
+    },
+    "pongal": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 245,
+      "estimated_calories_kcal": 450.8,
+      "approved": false
+    },
+    "pork chop": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 2,
+      "ingredient_weight_grams": 198,
+      "estimated_calories_kcal": 467.8,
+      "approved": false
+    },
+    "poutine": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Mozzarella substituted for cheese curds.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 305,
+      "estimated_calories_kcal": 638.4,
+      "approved": false
+    },
+    "pulled pork sandwich": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 295,
+      "estimated_calories_kcal": 582.0,
+      "approved": false
+    },
+    "puri": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Frying oil absorption unverified.",
+      "ingredient_count": 2,
+      "ingredient_weight_grams": 103,
+      "estimated_calories_kcal": 448.1,
+      "approved": false
+    },
+    "ramen": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Wheat flour substituted for prepared noodles.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 270,
+      "estimated_calories_kcal": 564.0,
+      "approved": false
+    },
+    "rasam": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 130,
+      "estimated_calories_kcal": 101.0,
+      "approved": false
+    },
+    "rava dosa": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked black gram substituted for dry batter ingredients.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 162,
+      "estimated_calories_kcal": 552.8,
+      "approved": false
+    },
+    "red velvet cake": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 190,
+      "estimated_calories_kcal": 694.6,
+      "approved": false
+    },
+    "risotto": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 305,
+      "estimated_calories_kcal": 544.5,
+      "approved": false
+    },
+    "salad": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 317,
+      "estimated_calories_kcal": 162.5,
+      "approved": false
+    },
+    "sambar": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 288,
+      "estimated_calories_kcal": 273.3,
+      "approved": false
+    },
+    "samosa": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Frying oil absorption unverified.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 235,
+      "estimated_calories_kcal": 539.9,
+      "approved": false
+    },
+    "scallops": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Breaded fried scallops used for generic scallops.",
+      "ingredient_count": 2,
+      "ingredient_weight_grams": 165,
+      "estimated_calories_kcal": 389.8,
+      "approved": false
+    },
+    "seaweed salad": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cabbage substituted for seaweed.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 172,
+      "estimated_calories_kcal": 138.1,
+      "approved": false
+    },
+    "shrimp and grits": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Semolina substituted for corn grits.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 315,
+      "estimated_calories_kcal": 570.9,
+      "approved": false
+    },
+    "spaghetti bolognese": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Wheat flour substituted for cooked pasta.",
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 357,
+      "estimated_calories_kcal": 683.9,
+      "approved": false
+    },
+    "spaghetti carbonara": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Wheat flour substituted for cooked pasta.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 225,
+      "estimated_calories_kcal": 597.1,
+      "approved": false
+    },
+    "spring rolls": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Wrapper and frying oil absorption unverified.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 185,
+      "estimated_calories_kcal": 399.5,
+      "approved": false
+    },
+    "strawberry shortcake": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 255,
+      "estimated_calories_kcal": 575.5,
+      "approved": false
+    },
+    "sushi": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked rice and raw tuna weights require preparation-specific review.",
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 245,
+      "estimated_calories_kcal": 297.6,
+      "approved": false
+    },
+    "tacos": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 280,
+      "estimated_calories_kcal": 586.1,
+      "approved": false
+    },
+    "takoyaki": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Squid substituted for octopus.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 197,
+      "estimated_calories_kcal": 553.4,
+      "approved": false
+    },
+    "tandoori chicken": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 3,
+      "ingredient_weight_grams": 250,
+      "estimated_calories_kcal": 432.4,
+      "approved": false
+    },
+    "tiramisu": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Bread substituted for ladyfinger biscuits.",
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 212,
+      "estimated_calories_kcal": 652.4,
+      "approved": false
+    },
+    "upma": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 217,
+      "estimated_calories_kcal": 473.5,
+      "approved": false
+    },
+    "uttapam": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked black gram substituted for dry fermented batter ingredients.",
+      "ingredient_count": 5,
+      "ingredient_weight_grams": 227,
+      "estimated_calories_kcal": 489.6,
+      "approved": false
+    },
+    "vada": {
+      "status": "requires_recipe_validation",
+      "known_issue": "Cooked black gram substituted for soaked ground lentils.",
+      "ingredient_count": 2,
+      "ingredient_weight_grams": 130,
+      "estimated_calories_kcal": 292.3,
+      "approved": false
+    },
+    "vada pav": {
+      "status": "requires_recipe_validation",
+      "known_issue": null,
+      "ingredient_count": 4,
+      "ingredient_weight_grams": 285,
+      "estimated_calories_kcal": 657.1,
+      "approved": false
+    }
+  }
+}

@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "total_recipes": 97,
+  "calculation_errors": [],
+  "warning_dishes": [],
+  "changed_calorie_estimates": [
+    "baby back ribs",
+    "baklava",
+    "beignets",
+    "cake",
+    "cannoli",
+    "carrot cake",
+    "chole bhature",
+    "churros",
+    "cup cakes",
+    "donuts",
+    "dumplings",
+    "fish and chips",
+    "gnocchi",
+    "gulab jamun",
+    "gyoza",
+    "idli",
+    "jalebi",
+    "laddu",
+    "masala dosa",
+    "pakora",
+    "plain dosa",
+    "puri",
+    "rava dosa",
+    "red velvet cake",
+    "samosa",
+    "spring rolls",
+    "strawberry shortcake",
+    "tacos",
+    "takoyaki",
+    "upma",
+    "uttapam",
+    "vada",
+    "vada pav"
+  ],
+  "foods": {
+    "baby back ribs": {
+      "calories_kcal": 506.0,
+      "protein_g": 35.0,
+      "carbohydrates_g": 18.1,
+      "fat_g": 32.3,
+      "ingredient_weight_grams": 210,
+      "previous_calories_kcal": 710.4,
+      "warnings": [],
+      "approved": false
+    },
+    "baklava": {
+      "calories_kcal": 324.1,
+      "protein_g": 4.9,
+      "carbohydrates_g": 45.8,
+      "fat_g": 15.5,
+      "ingredient_weight_grams": 78,
+      "previous_calories_kcal": 608.8,
+      "warnings": [],
+      "approved": false
+    },
+    "beef carpaccio": {
+      "calories_kcal": 245.7,
+      "protein_g": 23.4,
+      "carbohydrates_g": 1.0,
+      "fat_g": 16.7,
+      "ingredient_weight_grams": 135,
+      "previous_calories_kcal": 245.7,
+      "warnings": [],
+      "approved": false
+    },
+    "beef tartare": {
+      "calories_kcal": 272.6,
+      "protein_g": 29.4,
+      "carbohydrates_g": 2.0,
+      "fat_g": 15.4,
+      "ingredient_weight_grams": 175,
+      "previous_calories_kcal": 272.6,
+      "warnings": [],
+      "approved": false
+    },
+    "beet salad": {
+      "calories_kcal": 161.2,
+      "protein_g": 3.1,
+      "carbohydrates_g": 16.2,
+      "fat_g": 10.3,
+      "ingredient_weight_grams": 205,
+      "previous_calories_kcal": 161.2,
+      "warnings": [],
+      "approved": false
+    },
+    "beignets": {
+      "calories_kcal": 326.9,
+      "protein_g": 7.4,
+      "carbohydrates_g": 49.5,
+      "fat_g": 12.6,
+      "ingredient_weight_grams": 115,
+      "previous_calories_kcal": 538.3,
+      "warnings": [],
+      "approved": false
+    },
+    "bibimbap": {
+      "calories_kcal": 684.0,
+      "protein_g": 39.0,
+      "carbohydrates_g": 63.9,
+      "fat_g": 29.9,
+      "ingredient_weight_grams": 432,
+      "previous_calories_kcal": 684.0,
+      "warnings": [],
+      "approved": false
+    },
+    "bread pudding": {
+      "calories_kcal": 522.0,
+      "protein_g": 20.5,
+      "carbohydrates_g": 83.9,
+      "fat_g": 11.8,
+      "ingredient_weight_grams": 300,
+      "previous_calories_kcal": 522.0,
+      "warnings": [],
+      "approved": false
+    },
+    "bruschetta": {
+      "calories_kcal": 338.3,
+      "protein_g": 10.5,
+      "carbohydrates_g": 43.5,
+      "fat_g": 14.0,
+      "ingredient_weight_grams": 202,
+      "previous_calories_kcal": 338.3,
+      "warnings": [],
+      "approved": false
+    },
+    "butter chicken": {
+      "calories_kcal": 523.8,
+      "protein_g": 46.1,
+      "carbohydrates_g": 8.6,
+      "fat_g": 33.5,
+      "ingredient_weight_grams": 330,
+      "previous_calories_kcal": 523.8,
+      "warnings": [],
+      "approved": false
+    },
+    "caesar salad": {
+      "calories_kcal": 362.7,
+      "protein_g": 11.2,
+      "carbohydrates_g": 19.9,
+      "fat_g": 27.3,
+      "ingredient_weight_grams": 208,
+      "previous_calories_kcal": 362.7,
+      "warnings": [],
+      "approved": false
+    },
+    "cake": {
+      "calories_kcal": 467.5,
+      "protein_g": 10.9,
+      "carbohydrates_g": 62.7,
+      "fat_g": 21.0,
+      "ingredient_weight_grams": 138,
+      "previous_calories_kcal": 696.5,
+      "warnings": [],
+      "approved": false
+    },
+    "cannoli": {
+      "calories_kcal": 453.2,
+      "protein_g": 7.5,
+      "carbohydrates_g": 57.9,
+      "fat_g": 23.0,
+      "ingredient_weight_grams": 120,
+      "previous_calories_kcal": 681.3,
+      "warnings": [],
+      "approved": false
+    },
+    "caprese salad": {
+      "calories_kcal": 456.6,
+      "protein_g": 25.5,
+      "carbohydrates_g": 7.5,
+      "fat_g": 36.5,
+      "ingredient_weight_grams": 242,
+      "previous_calories_kcal": 456.6,
+      "warnings": [],
+      "approved": false
+    },
+    "carrot cake": {
+      "calories_kcal": 472.6,
+      "protein_g": 10.1,
+      "carbohydrates_g": 65.2,
+      "fat_g": 20.8,
+      "ingredient_weight_grams": 200,
+      "previous_calories_kcal": 704.0,
+      "warnings": [],
+      "approved": false
+    },
+    "ceviche": {
+      "calories_kcal": 145.0,
+      "protein_g": 25.8,
+      "carbohydrates_g": 7.8,
+      "fat_g": 1.1,
+      "ingredient_weight_grams": 255,
+      "previous_calories_kcal": 145.0,
+      "warnings": [],
+      "approved": false
+    },
+    "cheese plate": {
+      "calories_kcal": 412.1,
+      "protein_g": 24.9,
+      "carbohydrates_g": 10.1,
+      "fat_g": 30.6,
+      "ingredient_weight_grams": 160,
+      "previous_calories_kcal": 412.1,
+      "warnings": [],
+      "approved": false
+    },
+    "chicken tikka": {
+      "calories_kcal": 396.4,
+      "protein_g": 54.3,
+      "carbohydrates_g": 2.1,
+      "fat_g": 17.5,
+      "ingredient_weight_grams": 225,
+      "previous_calories_kcal": 396.4,
+      "warnings": [],
+      "approved": false
+    },
+    "chole bhature": {
+      "calories_kcal": 667.5,
+      "protein_g": 23.7,
+      "carbohydrates_g": 96.4,
+      "fat_g": 23.9,
+      "ingredient_weight_grams": 333,
+      "previous_calories_kcal": 848.4,
+      "warnings": [],
+      "approved": false
+    },
+    "churros": {
+      "calories_kcal": 336.5,
+      "protein_g": 5.9,
+      "carbohydrates_g": 52.4,
+      "fat_g": 13.1,
+      "ingredient_weight_grams": 77,
+      "previous_calories_kcal": 601.9,
+      "warnings": [],
+      "approved": false
+    },
+    "coconut chutney": {
+      "calories_kcal": 295.6,
+      "protein_g": 3.4,
+      "carbohydrates_g": 11.5,
+      "fat_g": 27.9,
+      "ingredient_weight_grams": 105,
+      "previous_calories_kcal": 295.6,
+      "warnings": [],
+      "approved": false
+    },
+    "creme brulee": {
+      "calories_kcal": 615.1,
+      "protein_g": 8.0,
+      "carbohydrates_g": 43.5,
+      "fat_g": 46.7,
+      "ingredient_weight_grams": 200,
+      "previous_calories_kcal": 615.1,
+      "warnings": [],
+      "approved": false
+    },
+    "croque madame": {
+      "calories_kcal": 611.6,
+      "protein_g": 26.9,
+      "carbohydrates_g": 45.8,
+      "fat_g": 35.7,
+      "ingredient_weight_grams": 215,
+      "previous_calories_kcal": 611.6,
+      "warnings": [],
+      "approved": false
+    },
+    "cup cakes": {
+      "calories_kcal": 398.7,
+      "protein_g": 8.5,
+      "carbohydrates_g": 50.4,
+      "fat_g": 19.6,
+      "ingredient_weight_grams": 113,
+      "previous_calories_kcal": 647.1,
+      "warnings": [],
+      "approved": false
+    },
+    "dal makhani": {
+      "calories_kcal": 408.4,
+      "protein_g": 15.4,
+      "carbohydrates_g": 39.9,
+      "fat_g": 22.3,
+      "ingredient_weight_grams": 320,
+      "previous_calories_kcal": 408.4,
+      "warnings": [],
+      "approved": false
+    },
+    "deviled eggs": {
+      "calories_kcal": 314.2,
+      "protein_g": 12.3,
+      "carbohydrates_g": 1.6,
+      "fat_g": 28.5,
+      "ingredient_weight_grams": 145,
+      "previous_calories_kcal": 314.2,
+      "warnings": [],
+      "approved": false
+    },
+    "donuts": {
+      "calories_kcal": 357.8,
+      "protein_g": 7.0,
+      "carbohydrates_g": 54.1,
+      "fat_g": 14.3,
+      "ingredient_weight_grams": 112,
+      "previous_calories_kcal": 606.3,
+      "warnings": [],
+      "approved": false
+    },
+    "dumplings": {
+      "calories_kcal": 337.1,
+      "protein_g": 28.6,
+      "carbohydrates_g": 38.5,
+      "fat_g": 8.5,
+      "ingredient_weight_grams": 170,
+      "previous_calories_kcal": 422.1,
+      "warnings": [],
+      "approved": false
+    },
+    "eggs benedict": {
+      "calories_kcal": 576.4,
+      "protein_g": 30.3,
+      "carbohydrates_g": 35.8,
+      "fat_g": 34.1,
+      "ingredient_weight_grams": 245,
+      "previous_calories_kcal": 576.4,
+      "warnings": [],
+      "approved": false
+    },
+    "escargots": {
+      "calories_kcal": 355.4,
+      "protein_g": 19.0,
+      "carbohydrates_g": 19.4,
+      "fat_g": 22.4,
+      "ingredient_weight_grams": 155,
+      "previous_calories_kcal": 355.4,
+      "warnings": [],
+      "approved": false
+    },
+    "fish and chips": {
+      "calories_kcal": 596.9,
+      "protein_g": 45.5,
+      "carbohydrates_g": 54.2,
+      "fat_g": 22.3,
+      "ingredient_weight_grams": 395,
+      "previous_calories_kcal": 718.6,
+      "warnings": [],
+      "approved": false
+    },
+    "fish biryani": {
+      "calories_kcal": 574.6,
+      "protein_g": 38.5,
+      "carbohydrates_g": 66.3,
+      "fat_g": 16.8,
+      "ingredient_weight_grams": 415,
+      "previous_calories_kcal": 574.6,
+      "warnings": [],
+      "approved": false
+    },
+    "fish curry": {
+      "calories_kcal": 438.2,
+      "protein_g": 39.2,
+      "carbohydrates_g": 14.5,
+      "fat_g": 25.3,
+      "ingredient_weight_grams": 357,
+      "previous_calories_kcal": 438.2,
+      "warnings": [],
+      "approved": false
+    },
+    "french onion soup": {
+      "calories_kcal": 378.1,
+      "protein_g": 13.3,
+      "carbohydrates_g": 36.3,
+      "fat_g": 20.8,
+      "ingredient_weight_grams": 272,
+      "previous_calories_kcal": 378.1,
+      "warnings": [],
+      "approved": false
+    },
+    "fried calamari": {
+      "calories_kcal": 297.5,
+      "protein_g": 30.5,
+      "carbohydrates_g": 13.2,
+      "fat_g": 12.7,
+      "ingredient_weight_grams": 170,
+      "previous_calories_kcal": 297.5,
+      "warnings": [],
+      "approved": false
+    },
+    "gnocchi": {
+      "calories_kcal": 365.8,
+      "protein_g": 7.7,
+      "carbohydrates_g": 57.4,
+      "fat_g": 13.2,
+      "ingredient_weight_grams": 210,
+      "previous_calories_kcal": 467.8,
+      "warnings": [],
+      "approved": false
+    },
+    "greek salad": {
+      "calories_kcal": 342.2,
+      "protein_g": 10.7,
+      "carbohydrates_g": 14.0,
+      "fat_g": 28.2,
+      "ingredient_weight_grams": 330,
+      "previous_calories_kcal": 342.2,
+      "warnings": [],
+      "approved": false
+    },
+    "grilled cheese sandwich": {
+      "calories_kcal": 607.5,
+      "protein_g": 25.7,
+      "carbohydrates_g": 46.1,
+      "fat_g": 36.0,
+      "ingredient_weight_grams": 180,
+      "previous_calories_kcal": 607.5,
+      "warnings": [],
+      "approved": false
+    },
+    "guacamole": {
+      "calories_kcal": 243.6,
+      "protein_g": 3.5,
+      "carbohydrates_g": 16.7,
+      "fat_g": 20.6,
+      "ingredient_weight_grams": 215,
+      "previous_calories_kcal": 243.6,
+      "warnings": [],
+      "approved": false
+    },
+    "gulab jamun": {
+      "calories_kcal": 449.2,
+      "protein_g": 11.2,
+      "carbohydrates_g": 69.8,
+      "fat_g": 15.6,
+      "ingredient_weight_grams": 103,
+      "previous_calories_kcal": 636.3,
+      "warnings": [],
+      "approved": false
+    },
+    "gyoza": {
+      "calories_kcal": 384.7,
+      "protein_g": 29.5,
+      "carbohydrates_g": 35.1,
+      "fat_g": 14.9,
+      "ingredient_weight_grams": 181,
+      "previous_calories_kcal": 470.4,
+      "warnings": [],
+      "approved": false
+    },
+    "hot dog": {
+      "calories_kcal": 462.4,
+      "protein_g": 21.5,
+      "carbohydrates_g": 38.6,
+      "fat_g": 24.4,
+      "ingredient_weight_grams": 205,
+      "previous_calories_kcal": 462.3,
+      "warnings": [],
+      "approved": false
+    },
+    "huevos rancheros": {
+      "calories_kcal": 459.5,
+      "protein_g": 19.7,
+      "carbohydrates_g": 35.9,
+      "fat_g": 26.4,
+      "ingredient_weight_grams": 307,
+      "previous_calories_kcal": 459.5,
+      "warnings": [],
+      "approved": false
+    },
+    "idli": {
+      "calories_kcal": 183.2,
+      "protein_g": 5.0,
+      "carbohydrates_g": 38.5,
+      "fat_g": 0.8,
+      "ingredient_weight_grams": 75,
+      "previous_calories_kcal": 285.1,
+      "warnings": [],
+      "approved": false
+    },
+    "jalebi": {
+      "calories_kcal": 396.9,
+      "protein_g": 5.3,
+      "carbohydrates_g": 68.8,
+      "fat_g": 13.0,
+      "ingredient_weight_grams": 92,
+      "previous_calories_kcal": 631.7,
+      "warnings": [],
+      "approved": false
+    },
+    "laddu": {
+      "calories_kcal": 367.8,
+      "protein_g": 5.3,
+      "carbohydrates_g": 53.8,
+      "fat_g": 16.0,
+      "ingredient_weight_grams": 80,
+      "previous_calories_kcal": 620.1,
+      "warnings": [],
+      "approved": false
+    },
+    "lobster bisque": {
+      "calories_kcal": 495.4,
+      "protein_g": 22.1,
+      "carbohydrates_g": 4.6,
+      "fat_g": 43.8,
+      "ingredient_weight_grams": 255,
+      "previous_calories_kcal": 495.4,
+      "warnings": [],
+      "approved": false
+    },
+    "lobster roll sandwich": {
+      "calories_kcal": 468.9,
+      "protein_g": 33.5,
+      "carbohydrates_g": 39.5,
+      "fat_g": 19.2,
+      "ingredient_weight_grams": 235,
+      "previous_calories_kcal": 468.9,
+      "warnings": [],
+      "approved": false
+    },
+    "macarons": {
+      "calories_kcal": 652.9,
+      "protein_g": 12.6,
+      "carbohydrates_g": 85.9,
+      "fat_g": 31.1,
+      "ingredient_weight_grams": 160,
+      "previous_calories_kcal": 652.8,
+      "warnings": [],
+      "approved": false
+    },
+    "masala dosa": {
+      "calories_kcal": 430.9,
+      "protein_g": 8.0,
+      "carbohydrates_g": 75.0,
+      "fat_g": 11.1,
+      "ingredient_weight_grams": 240,
+      "previous_calories_kcal": 558.8,
+      "warnings": [],
+      "approved": false
+    },
+    "miso soup": {
+      "calories_kcal": 105.6,
+      "protein_g": 9.1,
+      "carbohydrates_g": 10.8,
+      "fat_g": 3.9,
+      "ingredient_weight_grams": 140,
+      "previous_calories_kcal": 105.6,
+      "warnings": [],
+      "approved": false
+    },
+    "mussels": {
+      "calories_kcal": 407.6,
+      "protein_g": 43.3,
+      "carbohydrates_g": 16.1,
+      "fat_g": 17.8,
+      "ingredient_weight_grams": 222,
+      "previous_calories_kcal": 407.6,
+      "warnings": [],
+      "approved": false
+    },
+    "mutton biryani": {
+      "calories_kcal": 856.1,
+      "protein_g": 43.8,
+      "carbohydrates_g": 67.3,
+      "fat_g": 45.1,
+      "ingredient_weight_grams": 435,
+      "previous_calories_kcal": 856.1,
+      "warnings": [],
+      "approved": false
+    },
+    "mutton curry": {
+      "calories_kcal": 655.9,
+      "protein_g": 43.6,
+      "carbohydrates_g": 9.7,
+      "fat_g": 48.6,
+      "ingredient_weight_grams": 340,
+      "previous_calories_kcal": 655.9,
+      "warnings": [],
+      "approved": false
+    },
+    "oatmeal": {
+      "calories_kcal": 324.9,
+      "protein_g": 12.1,
+      "carbohydrates_g": 50.5,
+      "fat_g": 9.0,
+      "ingredient_weight_grams": 275,
+      "previous_calories_kcal": 324.9,
+      "warnings": [],
+      "approved": false
+    },
+    "oysters": {
+      "calories_kcal": 100.5,
+      "protein_g": 11.4,
+      "carbohydrates_g": 7.0,
+      "fat_g": 2.8,
+      "ingredient_weight_grams": 135,
+      "previous_calories_kcal": 100.5,
+      "warnings": [],
+      "approved": false
+    },
+    "pad thai": {
+      "calories_kcal": 524.7,
+      "protein_g": 33.4,
+      "carbohydrates_g": 47.0,
+      "fat_g": 22.1,
+      "ingredient_weight_grams": 385,
+      "previous_calories_kcal": 524.7,
+      "warnings": [],
+      "approved": false
+    },
+    "paella": {
+      "calories_kcal": 587.4,
+      "protein_g": 48.4,
+      "carbohydrates_g": 63.4,
+      "fat_g": 15.3,
+      "ingredient_weight_grams": 402,
+      "previous_calories_kcal": 587.4,
+      "warnings": [],
+      "approved": false
+    },
+    "pakora": {
+      "calories_kcal": 391.0,
+      "protein_g": 12.1,
+      "carbohydrates_g": 45.6,
+      "fat_g": 18.2,
+      "ingredient_weight_grams": 200,
+      "previous_calories_kcal": 493.2,
+      "warnings": [],
+      "approved": false
+    },
+    "palak paneer": {
+      "calories_kcal": 496.8,
+      "protein_g": 25.6,
+      "carbohydrates_g": 15.0,
+      "fat_g": 38.7,
+      "ingredient_weight_grams": 372,
+      "previous_calories_kcal": 496.8,
+      "warnings": [],
+      "approved": false
+    },
+    "paneer butter masala": {
+      "calories_kcal": 696.1,
+      "protein_g": 28.0,
+      "carbohydrates_g": 13.1,
+      "fat_g": 60.1,
+      "ingredient_weight_grams": 335,
+      "previous_calories_kcal": 696.1,
+      "warnings": [],
+      "approved": false
+    },
+    "paneer tikka": {
+      "calories_kcal": 625.9,
+      "protein_g": 30.9,
+      "carbohydrates_g": 10.1,
+      "fat_g": 51.6,
+      "ingredient_weight_grams": 252,
+      "previous_calories_kcal": 625.9,
+      "warnings": [],
+      "approved": false
+    },
+    "panna cotta": {
+      "calories_kcal": 616.8,
+      "protein_g": 9.9,
+      "carbohydrates_g": 41.7,
+      "fat_g": 47.2,
+      "ingredient_weight_grams": 230,
+      "previous_calories_kcal": 616.8,
+      "warnings": [],
+      "approved": false
+    },
+    "pav bhaji": {
+      "calories_kcal": 537.8,
+      "protein_g": 16.8,
+      "carbohydrates_g": 87.3,
+      "fat_g": 14.5,
+      "ingredient_weight_grams": 435,
+      "previous_calories_kcal": 537.8,
+      "warnings": [],
+      "approved": false
+    },
+    "peking duck": {
+      "calories_kcal": 542.0,
+      "protein_g": 46.9,
+      "carbohydrates_g": 40.9,
+      "fat_g": 20.4,
+      "ingredient_weight_grams": 250,
+      "previous_calories_kcal": 542.0,
+      "warnings": [],
+      "approved": false
+    },
+    "pho": {
+      "calories_kcal": 438.4,
+      "protein_g": 32.1,
+      "carbohydrates_g": 46.5,
+      "fat_g": 12.4,
+      "ingredient_weight_grams": 315,
+      "previous_calories_kcal": 438.4,
+      "warnings": [],
+      "approved": false
+    },
+    "plain dosa": {
+      "calories_kcal": 321.2,
+      "protein_g": 5.5,
+      "carbohydrates_g": 49.6,
+      "fat_g": 10.9,
+      "ingredient_weight_grams": 95,
+      "previous_calories_kcal": 464.4,
+      "warnings": [],
+      "approved": false
+    },
+    "poha": {
+      "calories_kcal": 444.1,
+      "protein_g": 7.3,
+      "carbohydrates_g": 76.3,
+      "fat_g": 12.6,
+      "ingredient_weight_grams": 287,
+      "previous_calories_kcal": 444.1,
+      "warnings": [],
+      "approved": false
+    },
+    "pongal": {
+      "calories_kcal": 450.8,
+      "protein_g": 12.6,
+      "carbohydrates_g": 65.5,
+      "fat_g": 15.7,
+      "ingredient_weight_grams": 245,
+      "previous_calories_kcal": 450.8,
+      "warnings": [],
+      "approved": false
+    },
+    "pork chop": {
+      "calories_kcal": 467.8,
+      "protein_g": 54.4,
+      "carbohydrates_g": 0.0,
+      "fat_g": 26.3,
+      "ingredient_weight_grams": 198,
+      "previous_calories_kcal": 467.8,
+      "warnings": [],
+      "approved": false
+    },
+    "poutine": {
+      "calories_kcal": 638.4,
+      "protein_g": 20.5,
+      "carbohydrates_g": 42.1,
+      "fat_g": 44.0,
+      "ingredient_weight_grams": 305,
+      "previous_calories_kcal": 638.4,
+      "warnings": [],
+      "approved": false
+    },
+    "pulled pork sandwich": {
+      "calories_kcal": 582.0,
+      "protein_g": 52.1,
+      "carbohydrates_g": 55.7,
+      "fat_g": 16.1,
+      "ingredient_weight_grams": 295,
+      "previous_calories_kcal": 582.0,
+      "warnings": [],
+      "approved": false
+    },
+    "puri": {
+      "calories_kcal": 293.1,
+      "protein_g": 7.3,
+      "carbohydrates_g": 39.6,
+      "fat_g": 13.4,
+      "ingredient_weight_grams": 67,
+      "previous_calories_kcal": 448.1,
+      "warnings": [],
+      "approved": false
+    },
+    "ramen": {
+      "calories_kcal": 523.4,
+      "protein_g": 39.3,
+      "carbohydrates_g": 48.0,
+      "fat_g": 18.5,
+      "ingredient_weight_grams": 365,
+      "previous_calories_kcal": 523.4,
+      "warnings": [],
+      "approved": false
+    },
+    "rasam": {
+      "calories_kcal": 101.0,
+      "protein_g": 4.0,
+      "carbohydrates_g": 10.7,
+      "fat_g": 5.2,
+      "ingredient_weight_grams": 130,
+      "previous_calories_kcal": 101.0,
+      "warnings": [],
+      "approved": false
+    },
+    "rava dosa": {
+      "calories_kcal": 390.2,
+      "protein_g": 8.5,
+      "carbohydrates_g": 63.3,
+      "fat_g": 11.0,
+      "ingredient_weight_grams": 120,
+      "previous_calories_kcal": 552.8,
+      "warnings": [],
+      "approved": false
+    },
+    "red velvet cake": {
+      "calories_kcal": 465.6,
+      "protein_g": 11.6,
+      "carbohydrates_g": 64.8,
+      "fat_g": 21.6,
+      "ingredient_weight_grams": 138,
+      "previous_calories_kcal": 694.6,
+      "warnings": [],
+      "approved": false
+    },
+    "risotto": {
+      "calories_kcal": 544.5,
+      "protein_g": 13.4,
+      "carbohydrates_g": 67.5,
+      "fat_g": 25.4,
+      "ingredient_weight_grams": 305,
+      "previous_calories_kcal": 544.5,
+      "warnings": [],
+      "approved": false
+    },
+    "salad": {
+      "calories_kcal": 162.5,
+      "protein_g": 3.0,
+      "carbohydrates_g": 12.5,
+      "fat_g": 12.4,
+      "ingredient_weight_grams": 317,
+      "previous_calories_kcal": 162.5,
+      "warnings": [],
+      "approved": false
+    },
+    "sambar": {
+      "calories_kcal": 273.3,
+      "protein_g": 12.1,
+      "carbohydrates_g": 39.4,
+      "fat_g": 8.6,
+      "ingredient_weight_grams": 288,
+      "previous_calories_kcal": 273.3,
+      "warnings": [],
+      "approved": false
+    },
+    "samosa": {
+      "calories_kcal": 410.7,
+      "protein_g": 9.9,
+      "carbohydrates_g": 60.0,
+      "fat_g": 16.3,
+      "ingredient_weight_grams": 205,
+      "previous_calories_kcal": 539.9,
+      "warnings": [],
+      "approved": false
+    },
+    "scallops": {
+      "calories_kcal": 345.6,
+      "protein_g": 28.9,
+      "carbohydrates_g": 16.2,
+      "fat_g": 17.5,
+      "ingredient_weight_grams": 160,
+      "previous_calories_kcal": 345.6,
+      "warnings": [],
+      "approved": false
+    },
+    "seaweed salad": {
+      "calories_kcal": 139.4,
+      "protein_g": 3.3,
+      "carbohydrates_g": 10.6,
+      "fat_g": 10.7,
+      "ingredient_weight_grams": 150,
+      "previous_calories_kcal": 139.4,
+      "warnings": [],
+      "approved": false
+    },
+    "shrimp and grits": {
+      "calories_kcal": 398.3,
+      "protein_g": 38.0,
+      "carbohydrates_g": 28.8,
+      "fat_g": 14.7,
+      "ingredient_weight_grams": 375,
+      "previous_calories_kcal": 398.3,
+      "warnings": [],
+      "approved": false
+    },
+    "spaghetti bolognese": {
+      "calories_kcal": 505.4,
+      "protein_g": 36.7,
+      "carbohydrates_g": 30.4,
+      "fat_g": 25.9,
+      "ingredient_weight_grams": 357,
+      "previous_calories_kcal": 505.4,
+      "warnings": [],
+      "approved": false
+    },
+    "spaghetti carbonara": {
+      "calories_kcal": 418.6,
+      "protein_g": 31.7,
+      "carbohydrates_g": 23.5,
+      "fat_g": 21.2,
+      "ingredient_weight_grams": 225,
+      "previous_calories_kcal": 418.6,
+      "warnings": [],
+      "approved": false
+    },
+    "spring rolls": {
+      "calories_kcal": 282.0,
+      "protein_g": 3.8,
+      "carbohydrates_g": 42.9,
+      "fat_g": 10.8,
+      "ingredient_weight_grams": 160,
+      "previous_calories_kcal": 399.5,
+      "warnings": [],
+      "approved": false
+    },
+    "strawberry shortcake": {
+      "calories_kcal": 400.8,
+      "protein_g": 7.1,
+      "carbohydrates_g": 62.6,
+      "fat_g": 15.7,
+      "ingredient_weight_grams": 205,
+      "previous_calories_kcal": 575.5,
+      "warnings": [],
+      "approved": false
+    },
+    "sushi": {
+      "calories_kcal": 297.6,
+      "protein_g": 23.0,
+      "carbohydrates_g": 48.5,
+      "fat_g": 0.8,
+      "ingredient_weight_grams": 245,
+      "previous_calories_kcal": 297.6,
+      "warnings": [],
+      "approved": false
+    },
+    "tacos": {
+      "calories_kcal": 518.1,
+      "protein_g": 42.2,
+      "carbohydrates_g": 36.4,
+      "fat_g": 23.3,
+      "ingredient_weight_grams": 260,
+      "previous_calories_kcal": 586.1,
+      "warnings": [],
+      "approved": false
+    },
+    "takoyaki": {
+      "calories_kcal": 338.6,
+      "protein_g": 19.9,
+      "carbohydrates_g": 34.1,
+      "fat_g": 14.5,
+      "ingredient_weight_grams": 158,
+      "previous_calories_kcal": 493.0,
+      "warnings": [],
+      "approved": false
+    },
+    "tandoori chicken": {
+      "calories_kcal": 432.4,
+      "protein_g": 60.7,
+      "carbohydrates_g": 2.3,
+      "fat_g": 18.4,
+      "ingredient_weight_grams": 250,
+      "previous_calories_kcal": 432.4,
+      "warnings": [],
+      "approved": false
+    },
+    "tiramisu": {
+      "calories_kcal": 741.3,
+      "protein_g": 12.5,
+      "carbohydrates_g": 86.4,
+      "fat_g": 42.3,
+      "ingredient_weight_grams": 212,
+      "previous_calories_kcal": 741.3,
+      "warnings": [],
+      "approved": false
+    },
+    "upma": {
+      "calories_kcal": 365.8,
+      "protein_g": 10.3,
+      "carbohydrates_g": 56.7,
+      "fat_g": 10.8,
+      "ingredient_weight_grams": 190,
+      "previous_calories_kcal": 473.5,
+      "warnings": [],
+      "approved": false
+    },
+    "uttapam": {
+      "calories_kcal": 346.4,
+      "protein_g": 6.4,
+      "carbohydrates_g": 55.4,
+      "fat_g": 11.0,
+      "ingredient_weight_grams": 180,
+      "previous_calories_kcal": 489.6,
+      "warnings": [],
+      "approved": false
+    },
+    "vada": {
+      "calories_kcal": 227.1,
+      "protein_g": 6.8,
+      "carbohydrates_g": 16.5,
+      "fat_g": 15.5,
+      "ingredient_weight_grams": 105,
+      "previous_calories_kcal": 292.3,
+      "warnings": [],
+      "approved": false
+    },
+    "vada pav": {
+      "calories_kcal": 561.9,
+      "protein_g": 16.0,
+      "carbohydrates_g": 87.3,
+      "fat_g": 17.8,
+      "ingredient_weight_grams": 265,
+      "previous_calories_kcal": 657.1,
+      "warnings": [],
+      "approved": false
+    }
+  }
+}

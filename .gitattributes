@@ -25,3 +25,6 @@ gradlew text eol=lf
 *.pte binary
 *.tflite binary
 *.db binary
+
+# Preserve upstream licence formatting
+licenses/** -whitespace

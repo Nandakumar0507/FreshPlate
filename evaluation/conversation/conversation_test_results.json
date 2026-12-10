@@ -1,0 +1,62 @@
+[
+  {
+    "test": "WELCOME",
+    "status": "ok",
+    "reply": "Welcome to FreshPlate!\n\nSend a food photograph for recognition and nutritional assessment.\n\nYou can also ask general food and nutrition questions.\n\nCommands: HELP, STATUS, CANCEL, RESET.",
+    "elapsed_seconds": 0.0
+  },
+  {
+    "test": "IMAGE RECOGNITION",
+    "status": "ok",
+    "reply": "*FreshPlate Food Recognition*\n\nThis looks like *Pizza*.\n\nIs this correct?\nReply YES, NO, or enter the correct food name.",
+    "elapsed_seconds": 12.314
+  },
+  {
+    "test": "FOOD CONFIRMATION",
+    "status": "ok",
+    "reply": "*FreshPlate Nutritional Assessment*\n\nFood: Pizza\nServing: 150 g (assumed)\n\nCalories: 420.00 kcal\nProtein: 17.59 g\nCarbohydrates: 44.89 g\nFat: 18.84 g\n\nSource: Offline USDA FoodData Central.\nValues are approximate. Portion weight is not measured from the image.\n\nYou can ask a follow-up question about this meal.",
+    "elapsed_seconds": 3.705
+  },
+  {
+    "test": "FOLLOW-UP QUESTION",
+    "status": "ok",
+    "reply": "*FreshPlate AI Explanation*\n\nProtein is essential for muscle maintenance and growth, as it builds and repairs muscle tissue. Adequate protein intake is necessary to support muscle gain, especially when combined with resistance exercise and a balanced diet.\n\nAI-generated general information. Not medical advice. Nutritional estimates may vary with ingredients and portion size.",
+    "elapsed_seconds": 13.68
+  },
+  {
+    "test": "MEAL STATUS",
+    "status": "ok",
+    "reply": "Current meal: pizza",
+    "elapsed_seconds": 0.0
+  },
+  {
+    "test": "RESET",
+    "status": "ok",
+    "reply": "Conversation cleared. Send a new food photograph or nutrition question.",
+    "elapsed_seconds": 0.0
+  },
+  {
+    "test": "DIRECT FOOD ASSESSMENT",
+    "status": "ok",
+    "reply": "*FreshPlate Nutritional Assessment*\n\nFood: Chicken Biryani\nServing: 250 g (assumed)\n\nCalories: 464.35 kcal\nProtein: 27.57 g\nCarbohydrates: 45.07 g\nFat: 18.13 g\n\nSource: Offline USDA FoodData Central.\nValues are approximate. Portion weight is not measured from the image.\n\nYou can ask a follow-up question about this meal.",
+    "elapsed_seconds": 3.691
+  },
+  {
+    "test": "UNSUPPORTED FOOD",
+    "status": "ok",
+    "reply": "This food is not supported by my offline nutrition database.\nPlease enter another food name or send a new photograph.",
+    "elapsed_seconds": 3.651
+  },
+  {
+    "test": "FOOD CORRECTION",
+    "status": "ok",
+    "reply": "*FreshPlate Nutritional Assessment*\n\nFood: Pizza\nServing: 150 g (assumed)\n\nCalories: 420.00 kcal\nProtein: 17.59 g\nCarbohydrates: 44.89 g\nFat: 18.84 g\n\nSource: Offline USDA FoodData Central.\nValues are approximate. Portion weight is not measured from the image.\n\nYou can ask a follow-up question about this meal.",
+    "elapsed_seconds": 3.632
+  },
+  {
+    "test": "FINAL RESET",
+    "status": "ok",
+    "reply": "Conversation cleared. Send a new food photograph or nutrition question.",
+    "elapsed_seconds": 0.0
+  }
+]

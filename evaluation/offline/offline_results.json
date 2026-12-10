@@ -1,0 +1,67 @@
+{
+  "android_health": {
+    "status": "ok",
+    "device": "RMX5051",
+    "execution": "android",
+    "job_id": "20c96661556e497983d47d16037c494c",
+    "elapsed_ms": 4,
+    "round_trip_ms": 1258.97,
+    "test_wall_seconds": 1.546
+  },
+  "offline_food_recognition": {
+    "status": "ok",
+    "food_name": "pizza",
+    "model": "MobileCLIP2",
+    "similarity": 0.2829607129096985,
+    "requires_confirmation": true,
+    "job_id": "296457f8c2be49a8ab46580f26af1862",
+    "elapsed_ms": 8325,
+    "round_trip_ms": 9687.22,
+    "test_wall_seconds": 9.926,
+    "expected_food": "pizza",
+    "prediction_correct": true
+  },
+  "offline_nutrition": {
+    "status": "ok",
+    "food_name": "pizza",
+    "serving_grams": 150,
+    "calories_kcal": 420,
+    "protein_g": 17.595,
+    "carbohydrates_g": 44.894999999999996,
+    "fat_g": 18.84,
+    "method": "existing_reference",
+    "preliminary_recipe": false,
+    "source": "Offline USDA FoodData Central",
+    "note": "Approximate values based on reference servings or assumed recipes. Portion size is not measured from the photograph.",
+    "job_id": "c6ae0854f6a046c8a81867f6f5d83b28",
+    "elapsed_ms": 384,
+    "round_trip_ms": 3278.62,
+    "test_wall_seconds": 3.487
+  },
+  "offline_llama_reasoning": {
+    "status": "ok",
+    "answer": "Here's a concise explanation: The estimated 17.59 g of protein in this meal is primarily from the cheese and pepperoni, with some meat and vegetables contributing to the protein content. This protein is essential for muscle recovery and growth, supporting muscle maintenance and exercise performance.",
+    "model": "Llama 3.2 1B Instruct",
+    "runtime": "ExecuTorch",
+    "execution": "android",
+    "grounded": true,
+    "elapsed_seconds": 12.563,
+    "stats": {
+      "prompt_tokens": 189,
+      "generated_tokens": 55,
+      "model_load_start_ms": 1796851595512,
+      "model_load_end_ms": 1796851598164,
+      "inference_start_ms": 1796851598164,
+      "inference_end_ms": 1796851607369,
+      "prompt_eval_end_ms": 1796851599351,
+      "first_token_ms": 1796851599351,
+      "aggregate_sampling_time_ms": 19,
+      "SCALING_FACTOR_UNITS_PER_SECOND": 1000,
+      "model_load_seconds": 2.652,
+      "generation_seconds": 8.018,
+      "tokens_per_second": 6.86,
+      "model_rss_mib": 1099.03125
+    },
+    "test_wall_seconds": 12.787
+  }
+}

@@ -1,0 +1,1871 @@
+{
+  "schema_version": 1,
+  "foods": {
+    "aloo gobi": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 200,
+      "recipe_ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 120
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 30
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Cauliflower omitted because it is not yet verified. Not measured from photograph."
+    },
+    "aloo paratha": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 185,
+      "recipe_ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 70
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 90
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 15
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "apple pie": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175012,
+      "candidate_description": "Pie, apple, prepared from recipe",
+      "serving_grams": 125,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "baby back ribs": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "baklava": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "beef carpaccio": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "beef tartare": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "beet salad": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "beignets": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "bibimbap": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "boiled eggs": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "bread": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 172673,
+      "candidate_description": "Bread, egg",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "bread pudding": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "breakfast burrito": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170787,
+      "candidate_description": "Fast foods, breakfast burrito, with egg, cheese, and sausage",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "bruschetta": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "butter chicken": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "caesar salad": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "cake": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 174937,
+      "candidate_description": "Cake, coffeecake, fruit",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "cannoli": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "caprese salad": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "carrot cake": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "ceviche": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "chana masala": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 270,
+      "recipe_ingredients": [
+        {
+          "ingredient": "chickpeas",
+          "fdc_id": 173799,
+          "grams": 160
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 60
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "chapati": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171844,
+      "candidate_description": "Bread, chapati or roti, plain, commercially prepared",
+      "serving_grams": 60,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "cheese plate": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 167671,
+      "candidate_description": "CRACKER BARREL, macaroni n' cheese plate, from kid's menu",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "cheeseburger": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170320,
+      "candidate_description": "McDONALD'S, Cheeseburger",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "cheesecake": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172711,
+      "candidate_description": "Cake, cheesecake, commercially prepared",
+      "serving_grams": 125,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "chicken biryani": {
+      "method": "existing_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "chicken curry": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 275,
+      "recipe_ingredients": [
+        {
+          "ingredient": "chicken",
+          "fdc_id": 171477,
+          "grams": 140
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 70
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 50
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "chicken quesadilla": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170765,
+      "candidate_description": "Fast foods, quesadilla, with chicken",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "chicken soup": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 172884,
+      "candidate_description": "Soup, stock, chicken, home-prepared",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "chicken tikka": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "chicken wings": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "chocolate cake": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 174933,
+      "candidate_description": "Cake, cherry fudge with chocolate frosting",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "chocolate mousse": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 168777,
+      "candidate_description": "Desserts, mousse, chocolate, prepared-from-recipe",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "chole bhature": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "churros": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "clam chowder": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174556,
+      "candidate_description": "CAMPBELL'S CHUNKY, New England Clam Chowder",
+      "serving_grams": 250,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "club sandwich": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170752,
+      "candidate_description": "Fast foods, grilled chicken, bacon and tomato club sandwich, with cheese, lettuce, and mayonnaise",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "coconut chutney": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "crab cakes": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171967,
+      "candidate_description": "Crustaceans, crab, blue, crab cakes, home recipe",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "creme brulee": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "croque madame": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "cup cakes": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "curd": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 169083,
+      "candidate_description": "Soybean, curd cheese",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "curd rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 245,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 160
+        },
+        {
+          "ingredient": "milk",
+          "fdc_id": 172217,
+          "grams": 80
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 5
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Milk is a temporary proxy; yogurt is not yet verified. Not measured from photograph."
+    },
+    "dal makhani": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "dal tadka": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 262,
+      "recipe_ingredients": [
+        {
+          "ingredient": "lentils",
+          "fdc_id": 172421,
+          "grams": 180
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 30
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "deviled eggs": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "donuts": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "dumplings": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 173488,
+      "candidate_description": "Babyfood, dinner, vegetables and dumplings and beef, junior",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "edamame": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "egg biryani": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 322,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 170
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "egg curry": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 242,
+      "recipe_ingredients": [
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 100
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 80
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 50
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "eggs benedict": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "escargots": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "falafel": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172455,
+      "candidate_description": "Falafel, home-prepared",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "filet mignon": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "fish and chips": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "fish biryani": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "fish curry": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "fish fry": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "foie gras": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "french fries": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 167672,
+      "candidate_description": "DENNY'S, french fries",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "french onion soup": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "french toast": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 172035,
+      "candidate_description": "Fast foods, french toast sticks",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "fried calamari": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "fried chicken": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 167719,
+      "candidate_description": "Chicken, meatless, breaded, fried",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "fried rice": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 167668,
+      "candidate_description": "Restaurant, Chinese, fried rice, without meat",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "frozen yogurt": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "fruit salad": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "garlic bread": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "gnocchi": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "greek salad": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "grilled cheese sandwich": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 170752,
+      "candidate_description": "Fast foods, grilled chicken, bacon and tomato club sandwich, with cheese, lettuce, and mayonnaise",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "grilled chicken": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 173312,
+      "candidate_description": "McDONALD'S, Bacon Ranch Salad with Grilled Chicken",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "grilled salmon": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "guacamole": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "gulab jamun": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "gyoza": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "hamburger": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": 170717,
+      "candidate_description": "McDONALD'S, Hamburger",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "hot and sour soup": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174808,
+      "candidate_description": "Soup, hot and sour, Chinese restaurant",
+      "serving_grams": 250,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "hot dog": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 168560,
+      "candidate_description": "Pickle relish, hot dog",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "huevos rancheros": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "hummus": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174289,
+      "candidate_description": "Hummus, commercial",
+      "serving_grams": 100,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "ice cream": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": 172226,
+      "candidate_description": "Ice cream sandwich",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "idli": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "jalebi": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "jeera rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 208,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 200
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "kheer": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "khichdi": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 248,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 120
+        },
+        {
+          "ingredient": "lentils",
+          "fdc_id": 172421,
+          "grams": 120
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "laddu": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "lasagna": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 169851,
+      "candidate_description": "OLIVE GARDEN, lasagna classico",
+      "serving_grams": 250,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "lemon rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 210,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 200
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Lemon and seasonings are not included. Not measured from photograph."
+    },
+    "lobster bisque": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "lobster roll sandwich": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "macaroni and cheese": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 172259,
+      "candidate_description": "Babyfood, macaroni and cheese, toddler",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "macarons": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "masala dosa": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "miso soup": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "mixed vegetable curry": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 232,
+      "recipe_ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 100
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 70
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 50
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Other vegetables are not yet included. Not measured from photograph."
+    },
+    "mussels": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "mutton biryani": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "mutton curry": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "naan": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171845,
+      "candidate_description": "Bread, naan, plain, commercially prepared, refrigerated",
+      "serving_grams": 90,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "nachos": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170336,
+      "candidate_description": "TACO BELL, Nachos",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "noodles": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 168914,
+      "candidate_description": "Rice noodles, cooked",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "oatmeal": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 172678,
+      "candidate_description": "Bread, oatmeal",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "omelette": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "onion rings": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 169844,
+      "candidate_description": "DENNY'S, onion rings",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "oysters": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pad thai": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "paella": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pakora": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "palak paneer": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pancakes": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 170092,
+      "candidate_description": "Potato pancakes",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "paneer butter masala": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "paneer tikka": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "panna cotta": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "paratha": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 102,
+      "recipe_ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 90
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "pasta": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 168900,
+      "candidate_description": "Pasta, gluten-free, corn, cooked",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "pav bhaji": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "peking duck": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pho": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pizza": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": 172041,
+      "candidate_description": "PIZZA HUT 12\" Cheese Pizza, Pan Crust",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "plain dosa": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "plain rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 200,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 200
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "poha": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pongal": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pork chop": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "poutine": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "prime rib": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "pulao": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 230,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 180
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "pulled pork sandwich": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "puri": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "rajma": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 280,
+      "recipe_ingredients": [
+        {
+          "ingredient": "chickpeas",
+          "fdc_id": 173799,
+          "grams": 160
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 70
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Chickpeas are a temporary proxy for kidney beans. Not measured from photograph."
+    },
+    "ramen": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "rasam": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "rava dosa": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "ravioli": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "red velvet cake": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "risotto": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "roti": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171844,
+      "candidate_description": "Bread, chapati or roti, plain, commercially prepared",
+      "serving_grams": 60,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "salad": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 175160,
+      "candidate_description": "Fish, tuna salad",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "sambar": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "samosa": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "sandwich": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 172226,
+      "candidate_description": "Ice cream sandwich",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "sashimi": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "scallops": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "scrambled eggs": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "seaweed salad": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "shrimp and grits": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "spaghetti": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 168912,
+      "candidate_description": "Spaghetti, spinach, cooked",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "spaghetti bolognese": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "spaghetti carbonara": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "spring rolls": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "steak": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 167673,
+      "candidate_description": "DENNY'S, top sirloin steak",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "strawberry shortcake": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "sushi": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "tacos": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "takoyaki": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "tandoori chicken": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "tiramisu": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "toast": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": 172035,
+      "candidate_description": "Fast foods, french toast sticks",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "tuna tartare": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "upma": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "uttapam": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "vada": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "vada pav": {
+      "method": "pending_review",
+      "approved": false,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "vegetable biryani": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 282,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 170
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 60
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Vegetable variety and spices are simplified. Not measured from photograph."
+    },
+    "vegetable soup": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 205,
+      "recipe_ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 80
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 80
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 5
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Other vegetables and broth are not included. Not measured from photograph."
+    },
+    "waffles": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175039,
+      "candidate_description": "Waffles, plain, prepared from recipe",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    }
+  }
+}

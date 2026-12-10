@@ -1,0 +1,4689 @@
+{
+  "schema_version": 1,
+  "foods": {
+    "aloo gobi": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 300,
+      "recipe_ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 100
+        },
+        {
+          "ingredient": "cauliflower",
+          "fdc_id": 170397,
+          "grams": 120
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 30
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe using USDA ingredient references. Spices, water, and some minor ingredients may be omitted. Ingredient quantities are assumed, not measured from the photo."
+    },
+    "aloo paratha": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 185,
+      "recipe_ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 70
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 90
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 15
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "apple pie": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175012,
+      "candidate_description": "Pie, apple, prepared from recipe",
+      "serving_grams": 125,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "baby back ribs": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cooked_pork_backribs",
+          "fdc_id": 168300,
+          "grams": 150,
+          "usda_description": "Pork, fresh, backribs, separable lean and fat, cooked, roasted"
+        },
+        {
+          "ingredient": "honey",
+          "fdc_id": 169640,
+          "grams": 20,
+          "usda_description": "Honey"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        }
+      ],
+      "ingredient_weight_grams": 210,
+      "estimated_nutrients": {
+        "calories_kcal": 506.0,
+        "protein_g": 35.0,
+        "carbohydrates_g": 18.1,
+        "fat_g": 32.3
+      },
+      "notes": "Rib reference is edible meat and fat; bone weight excluded. Preparation and serving assumptions remain unvalidated."
+    },
+    "baklava": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 35,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 18,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "honey",
+          "fdc_id": 169640,
+          "grams": 25,
+          "usda_description": "Honey"
+        }
+      ],
+      "ingredient_weight_grams": 78,
+      "estimated_nutrients": {
+        "calories_kcal": 324.1,
+        "protein_g": 4.9,
+        "carbohydrates_g": 45.8,
+        "fat_g": 15.5
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "beef carpaccio": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "raw_beef_tenderloin",
+          "fdc_id": 174736,
+          "grams": 110,
+          "usda_description": "Beef, New Zealand, imported, tenderloin, separable lean only, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        },
+        {
+          "ingredient": "lemon_juice",
+          "fdc_id": 167747,
+          "grams": 15,
+          "usda_description": "Lemon juice, raw"
+        }
+      ],
+      "ingredient_weight_grams": 135,
+      "estimated_nutrients": {
+        "calories_kcal": 245.7,
+        "protein_g": 23.4,
+        "carbohydrates_g": 1.0,
+        "fat_g": 16.7
+      },
+      "notes": "Raw beef reference is a nutritional proxy; preparation varies. Preparation and serving assumptions remain unvalidated."
+    },
+    "beef tartare": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "raw_ground_beef",
+          "fdc_id": 174030,
+          "grams": 130,
+          "usda_description": "Beef, ground, 90% lean meat / 10% fat, raw"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 20,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "raw_egg",
+          "fdc_id": 171287,
+          "grams": 25,
+          "usda_description": "Egg, whole, raw, fresh"
+        }
+      ],
+      "ingredient_weight_grams": 175,
+      "estimated_nutrients": {
+        "calories_kcal": 272.6,
+        "protein_g": 29.4,
+        "carbohydrates_g": 2.0,
+        "fat_g": 15.4
+      },
+      "notes": "Raw meat and egg reference; preparation varies. Preparation and serving assumptions remain unvalidated."
+    },
+    "beet salad": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "beetroot",
+          "fdc_id": 169146,
+          "grams": 150,
+          "usda_description": "Beets, cooked, boiled, drained"
+        },
+        {
+          "ingredient": "lettuce",
+          "fdc_id": 169249,
+          "grams": 45,
+          "usda_description": "Lettuce, green leaf, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 205,
+      "estimated_nutrients": {
+        "calories_kcal": 161.2,
+        "protein_g": 3.1,
+        "carbohydrates_g": 16.2,
+        "fat_g": 10.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "beignets": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "milk",
+          "fdc_id": 172217,
+          "grams": 45,
+          "usda_description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 15,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 115,
+      "estimated_nutrients": {
+        "calories_kcal": 326.9,
+        "protein_g": 7.4,
+        "carbohydrates_g": 49.5,
+        "fat_g": 12.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "bibimbap": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 170,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "beef",
+          "fdc_id": 171794,
+          "grams": 90,
+          "usda_description": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 55,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "spinach",
+          "fdc_id": 168463,
+          "grams": 60,
+          "usda_description": "Spinach, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 45,
+          "usda_description": "Carrots, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 432,
+      "estimated_nutrients": {
+        "calories_kcal": 684.0,
+        "protein_g": 39.0,
+        "carbohydrates_g": 63.9,
+        "fat_g": 29.9
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "boiled eggs": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 173424,
+      "candidate_description": "Egg, whole, cooked, hard-boiled",
+      "serving_grams": 100,
+      "recipe_ingredients": [],
+      "notes": "Curated USDA reference with assumed serving size. Actual preparation and portion may differ."
+    },
+    "bread": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 167532,
+      "candidate_description": "Bread, white wheat",
+      "serving_grams": 60,
+      "recipe_ingredients": [],
+      "notes": "White wheat bread reference. Assumed serving size, not measured from photograph."
+    },
+    "bread pudding": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 110,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "milk",
+          "fdc_id": 172217,
+          "grams": 110,
+          "usda_description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 50,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 30,
+          "usda_description": "Sugars, granulated"
+        }
+      ],
+      "ingredient_weight_grams": 300,
+      "estimated_nutrients": {
+        "calories_kcal": 522.0,
+        "protein_g": 20.5,
+        "carbohydrates_g": 83.9,
+        "fat_g": 11.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "breakfast burrito": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170787,
+      "candidate_description": "Fast foods, breakfast burrito, with egg, cheese, and sausage",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "bruschetta": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 90,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 100,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 202,
+      "estimated_nutrients": {
+        "calories_kcal": 338.3,
+        "protein_g": 10.5,
+        "carbohydrates_g": 43.5,
+        "fat_g": 14.0
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "butter chicken": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "fdc_id": 171477,
+          "grams": 140,
+          "usda_description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 90,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 45,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40,
+          "usda_description": "Onions, raw"
+        }
+      ],
+      "ingredient_weight_grams": 330,
+      "estimated_nutrients": {
+        "calories_kcal": 523.8,
+        "protein_g": 46.1,
+        "carbohydrates_g": 8.6,
+        "fat_g": 33.5
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "caesar salad": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "lettuce",
+          "fdc_id": 169249,
+          "grams": 130,
+          "usda_description": "Lettuce, green leaf, raw"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 35,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 25,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 18,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 208,
+      "estimated_nutrients": {
+        "calories_kcal": 362.7,
+        "protein_g": 11.2,
+        "carbohydrates_g": 19.9,
+        "fat_g": 27.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "cake": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 30,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 45,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 18,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 138,
+      "estimated_nutrients": {
+        "calories_kcal": 467.5,
+        "protein_g": 10.9,
+        "carbohydrates_g": 62.7,
+        "fat_g": 21.0
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "cannoli": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 40,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 45,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 20,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "chocolate",
+          "fdc_id": 170272,
+          "grams": 15,
+          "usda_description": "Chocolate, dark, 60-69% cacao solids"
+        }
+      ],
+      "ingredient_weight_grams": 120,
+      "estimated_nutrients": {
+        "calories_kcal": 453.2,
+        "protein_g": 7.5,
+        "carbohydrates_g": 57.9,
+        "fat_g": 23.0
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "caprese salad": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "mozzarella",
+          "fdc_id": 170845,
+          "grams": 110,
+          "usda_description": "Cheese, mozzarella, whole milk"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 120,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 242,
+      "estimated_nutrients": {
+        "calories_kcal": 456.6,
+        "protein_g": 25.5,
+        "carbohydrates_g": 7.5,
+        "fat_g": 36.5
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "carrot cake": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 40,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 75,
+          "usda_description": "Carrots, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 30,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 40,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 200,
+      "estimated_nutrients": {
+        "calories_kcal": 472.6,
+        "protein_g": 10.1,
+        "carbohydrates_g": 65.2,
+        "fat_g": 20.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "ceviche": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "raw_cod",
+          "fdc_id": 171955,
+          "grams": 140,
+          "usda_description": "Fish, cod, Atlantic, raw"
+        },
+        {
+          "ingredient": "lemon_juice",
+          "fdc_id": 167747,
+          "grams": 45,
+          "usda_description": "Lemon juice, raw"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 35,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        }
+      ],
+      "ingredient_weight_grams": 255,
+      "estimated_nutrients": {
+        "calories_kcal": 145.0,
+        "protein_g": 25.8,
+        "carbohydrates_g": 7.8,
+        "fat_g": 1.1
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "chana masala": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 270,
+      "recipe_ingredients": [
+        {
+          "ingredient": "chickpeas",
+          "fdc_id": 173799,
+          "grams": 160
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 60
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "chapati": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171844,
+      "candidate_description": "Bread, chapati or roti, plain, commercially prepared",
+      "serving_grams": 60,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "cheese plate": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 55,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "mozzarella",
+          "fdc_id": 170845,
+          "grams": 55,
+          "usda_description": "Cheese, mozzarella, whole milk"
+        },
+        {
+          "ingredient": "apple",
+          "fdc_id": 171688,
+          "grams": 50,
+          "usda_description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+        }
+      ],
+      "ingredient_weight_grams": 160,
+      "estimated_nutrients": {
+        "calories_kcal": 412.1,
+        "protein_g": 24.9,
+        "carbohydrates_g": 10.1,
+        "fat_g": 30.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "cheeseburger": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170320,
+      "candidate_description": "McDONALD'S, Cheeseburger",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "cheesecake": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172711,
+      "candidate_description": "Cake, cheesecake, commercially prepared",
+      "serving_grams": 125,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "chicken biryani": {
+      "method": "existing_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "chicken curry": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 275,
+      "recipe_ingredients": [
+        {
+          "ingredient": "chicken",
+          "fdc_id": 171477,
+          "grams": 140
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 70
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 50
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "chicken quesadilla": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170765,
+      "candidate_description": "Fast foods, quesadilla, with chicken",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "chicken soup": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172925,
+      "candidate_description": "Soup, chicken noodle, dry, mix, prepared with water",
+      "serving_grams": 250,
+      "recipe_ingredients": [],
+      "notes": "Chicken noodle soup prepared from dry mix with water. Assumed serving size, not measured from photograph."
+    },
+    "chicken tikka": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "fdc_id": 171477,
+          "grams": 170,
+          "usda_description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
+        },
+        {
+          "ingredient": "yogurt",
+          "fdc_id": 171284,
+          "grams": 45,
+          "usda_description": "Yogurt, plain, whole milk"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 225,
+      "estimated_nutrients": {
+        "calories_kcal": 396.4,
+        "protein_g": 54.3,
+        "carbohydrates_g": 2.1,
+        "fat_g": 17.5
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "chicken wings": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172391,
+      "candidate_description": "Chicken, broilers or fryers, wing, meat only, cooked, fried",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Fried wing meat only; sauces and bones excluded. Assumed serving size, not measured from photograph."
+    },
+    "chocolate cake": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172697,
+      "candidate_description": "Cake, chocolate, prepared from recipe without frosting",
+      "serving_grams": 125,
+      "recipe_ingredients": [],
+      "notes": "Chocolate cake without frosting; frosting excluded. Serving size is assumed, not measured from the photo."
+    },
+    "chocolate mousse": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 168777,
+      "candidate_description": "Desserts, mousse, chocolate, prepared-from-recipe",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "chole bhature": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "chickpeas",
+          "fdc_id": 173799,
+          "grams": 160,
+          "usda_description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 50,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 65,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 18,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 333,
+      "estimated_nutrients": {
+        "calories_kcal": 667.5,
+        "protein_g": 23.7,
+        "carbohydrates_g": 96.4,
+        "fat_g": 23.9
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "churros": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 20,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 77,
+      "estimated_nutrients": {
+        "calories_kcal": 336.5,
+        "protein_g": 5.9,
+        "carbohydrates_g": 52.4,
+        "fat_g": 13.1
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "clam chowder": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174556,
+      "candidate_description": "CAMPBELL'S CHUNKY, New England Clam Chowder",
+      "serving_grams": 250,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "club sandwich": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170752,
+      "candidate_description": "Fast foods, grilled chicken, bacon and tomato club sandwich, with cheese, lettuce, and mayonnaise",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "coconut chutney": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "coconut",
+          "fdc_id": 170169,
+          "grams": 65,
+          "usda_description": "Nuts, coconut meat, raw"
+        },
+        {
+          "ingredient": "yogurt",
+          "fdc_id": 171284,
+          "grams": 35,
+          "usda_description": "Yogurt, plain, whole milk"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 5,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 105,
+      "estimated_nutrients": {
+        "calories_kcal": 295.6,
+        "protein_g": 3.4,
+        "carbohydrates_g": 11.5,
+        "fat_g": 27.9
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "crab cakes": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171967,
+      "candidate_description": "Crustaceans, crab, blue, crab cakes, home recipe",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "creme brulee": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 115,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 45,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 40,
+          "usda_description": "Sugars, granulated"
+        }
+      ],
+      "ingredient_weight_grams": 200,
+      "estimated_nutrients": {
+        "calories_kcal": 615.1,
+        "protein_g": 8.0,
+        "carbohydrates_g": 43.5,
+        "fat_g": 46.7
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "croque madame": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 100,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 45,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 55,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 215,
+      "estimated_nutrients": {
+        "calories_kcal": 611.6,
+        "protein_g": 26.9,
+        "carbohydrates_g": 45.8,
+        "fat_g": 35.7
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "cup cakes": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 35,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 25,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 35,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 18,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 113,
+      "estimated_nutrients": {
+        "calories_kcal": 398.7,
+        "protein_g": 8.5,
+        "carbohydrates_g": 50.4,
+        "fat_g": 19.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "curd": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170886,
+      "candidate_description": "Yogurt, plain, low fat",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Plain low-fat yogurt; actual curd fat content may differ. Serving size is assumed, not measured from the photo."
+    },
+    "curd rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 265,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 160
+        },
+        {
+          "ingredient": "yogurt",
+          "fdc_id": 171284,
+          "grams": 100
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 5
+        }
+      ],
+      "notes": "Illustrative recipe using USDA ingredient references. Spices, water, and some minor ingredients may be omitted. Ingredient quantities are assumed, not measured from the photo."
+    },
+    "dal makhani": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "black_gram",
+          "fdc_id": 172427,
+          "grams": 180,
+          "usda_description": "Mungo beans, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 60,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 25,
+          "usda_description": "Cream, fluid, heavy whipping"
+        }
+      ],
+      "ingredient_weight_grams": 320,
+      "estimated_nutrients": {
+        "calories_kcal": 408.4,
+        "protein_g": 15.4,
+        "carbohydrates_g": 39.9,
+        "fat_g": 22.3
+      },
+      "notes": "Bean variety and preparation require review. Preparation and serving assumptions remain unvalidated."
+    },
+    "dal tadka": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 262,
+      "recipe_ingredients": [
+        {
+          "ingredient": "lentils",
+          "fdc_id": 172421,
+          "grams": 180
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 30
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "deviled eggs": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 110,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        },
+        {
+          "ingredient": "yogurt",
+          "fdc_id": 171284,
+          "grams": 20,
+          "usda_description": "Yogurt, plain, whole milk"
+        }
+      ],
+      "ingredient_weight_grams": 145,
+      "estimated_nutrients": {
+        "calories_kcal": 314.2,
+        "protein_g": 12.3,
+        "carbohydrates_g": 1.6,
+        "fat_g": 28.5
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "donuts": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 20,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "milk",
+          "fdc_id": 172217,
+          "grams": 35,
+          "usda_description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 112,
+      "estimated_nutrients": {
+        "calories_kcal": 357.8,
+        "protein_g": 7.0,
+        "carbohydrates_g": 54.1,
+        "fat_g": 14.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "dumplings": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 50,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "pork",
+          "fdc_id": 168233,
+          "grams": 75,
+          "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+        },
+        {
+          "ingredient": "cabbage",
+          "fdc_id": 169976,
+          "grams": 45,
+          "usda_description": "Cabbage, cooked, boiled, drained, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 170,
+      "estimated_nutrients": {
+        "calories_kcal": 337.1,
+        "protein_g": 28.6,
+        "carbohydrates_g": 38.5,
+        "fat_g": 8.5
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "edamame": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 168411,
+      "candidate_description": "Edamame, frozen, prepared",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Prepared edamame; edible portion only. Serving size is assumed, not measured from the photo."
+    },
+    "egg biryani": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 322,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 170
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "egg curry": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 242,
+      "recipe_ingredients": [
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 100
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 80
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 50
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "eggs benedict": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 110,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 80,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 20,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "pork",
+          "fdc_id": 168233,
+          "grams": 35,
+          "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+        }
+      ],
+      "ingredient_weight_grams": 245,
+      "estimated_nutrients": {
+        "calories_kcal": 576.4,
+        "protein_g": 30.3,
+        "carbohydrates_g": 35.8,
+        "fat_g": 34.1
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "escargots": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "raw_snails",
+          "fdc_id": 167744,
+          "grams": 90,
+          "usda_description": "Mollusks, snail, raw"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 25,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 40,
+          "usda_description": "Bread, white wheat"
+        }
+      ],
+      "ingredient_weight_grams": 155,
+      "estimated_nutrients": {
+        "calories_kcal": 355.4,
+        "protein_g": 19.0,
+        "carbohydrates_g": 19.4,
+        "fat_g": 22.4
+      },
+      "notes": "Raw snails used; cooked yield and butter require review. Preparation and serving assumptions remain unvalidated."
+    },
+    "falafel": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172455,
+      "candidate_description": "Falafel, home-prepared",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "filet mignon": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 173117,
+      "candidate_description": "Beef, tenderloin, steak, separable lean only, trimmed to 1/8\" fat, choice, cooked, broiled",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Cooked broiled beef tenderloin. Serving size is assumed, not measured from the photo."
+    },
+    "fish and chips": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "fish",
+          "fdc_id": 171956,
+          "grams": 170,
+          "usda_description": "Fish, cod, Atlantic, cooked, dry heat"
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 180,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 25,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 20,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 395,
+      "estimated_nutrients": {
+        "calories_kcal": 596.9,
+        "protein_g": 45.5,
+        "carbohydrates_g": 54.2,
+        "fat_g": 22.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "fish biryani": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "fish",
+          "fdc_id": 171956,
+          "grams": 140,
+          "usda_description": "Fish, cod, Atlantic, cooked, dry heat"
+        },
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 180,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 415,
+      "estimated_nutrients": {
+        "calories_kcal": 574.6,
+        "protein_g": 38.5,
+        "carbohydrates_g": 66.3,
+        "fat_g": 16.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "fish curry": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "fish",
+          "fdc_id": 171956,
+          "grams": 160,
+          "usda_description": "Fish, cod, Atlantic, cooked, dry heat"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 90,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 60,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "coconut",
+          "fdc_id": 170169,
+          "grams": 35,
+          "usda_description": "Nuts, coconut meat, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 357,
+      "estimated_nutrients": {
+        "calories_kcal": 438.2,
+        "protein_g": 39.2,
+        "carbohydrates_g": 14.5,
+        "fat_g": 25.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "fish fry": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171956,
+      "candidate_description": "Fish, cod, Atlantic, cooked, dry heat",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Cooked cod only; frying oil and batter NOT included. Assumed serving size, not measured from photograph."
+    },
+    "foie gras": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171100,
+      "candidate_description": "Pate de foie gras, canned (goose liver pate), smoked",
+      "serving_grams": 60,
+      "recipe_ingredients": [],
+      "notes": "Canned smoked goose liver pate; preparation may differ. Serving size is assumed, not measured from the photo."
+    },
+    "french fries": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 167672,
+      "candidate_description": "DENNY'S, french fries",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "french onion soup": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 190,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 40,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 30,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 12,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 272,
+      "estimated_nutrients": {
+        "calories_kcal": 378.1,
+        "protein_g": 13.3,
+        "carbohydrates_g": 36.3,
+        "fat_g": 20.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "french toast": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174998,
+      "candidate_description": "French toast, prepared from recipe, made with low fat (2%) milk",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Prepared French toast made with 2% milk. Assumed serving size, not measured from photograph."
+    },
+    "fried calamari": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "fried_squid",
+          "fdc_id": 171982,
+          "grams": 170,
+          "usda_description": "Mollusks, squid, mixed species, cooked, fried"
+        }
+      ],
+      "ingredient_weight_grams": 170,
+      "estimated_nutrients": {
+        "calories_kcal": 297.5,
+        "protein_g": 30.5,
+        "carbohydrates_g": 13.2,
+        "fat_g": 12.7
+      },
+      "notes": "Fried squid reference already includes frying; separate flour and oil removed."
+    },
+    "fried chicken": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171449,
+      "candidate_description": "Chicken, broilers or fryers, meat and skin, cooked, fried, flour",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Flour-coated fried chicken reference. Assumed serving size, not measured from photograph."
+    },
+    "fried rice": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 167668,
+      "candidate_description": "Restaurant, Chinese, fried rice, without meat",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "frozen yogurt": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170908,
+      "candidate_description": "Yogurt, frozen, flavors other than chocolate, lowfat",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Low-fat frozen yogurt; toppings excluded. Serving size is assumed, not measured from the photo."
+    },
+    "fruit salad": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174670,
+      "candidate_description": "Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, juice pack, solids and liquids",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Canned fruit salad in juice; fresh fruit may differ. Assumed serving size, not measured from photograph."
+    },
+    "garlic bread": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 167939,
+      "candidate_description": "Garlic bread, frozen",
+      "serving_grams": 100,
+      "recipe_ingredients": [],
+      "notes": "Frozen garlic bread reference; preparation may differ. Serving size is assumed, not measured from the photo."
+    },
+    "gnocchi": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 160,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 35,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 210,
+      "estimated_nutrients": {
+        "calories_kcal": 365.8,
+        "protein_g": 7.7,
+        "carbohydrates_g": 57.4,
+        "fat_g": 13.2
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "greek salad": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 120,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "cucumber",
+          "fdc_id": 168409,
+          "grams": 100,
+          "usda_description": "Cucumber, with peel, raw"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "feta",
+          "fdc_id": 173420,
+          "grams": 60,
+          "usda_description": "Cheese, feta"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 330,
+      "estimated_nutrients": {
+        "calories_kcal": 342.2,
+        "protein_g": 10.7,
+        "carbohydrates_g": 14.0,
+        "fat_g": 28.2
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "grilled cheese sandwich": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 100,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 65,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 180,
+      "estimated_nutrients": {
+        "calories_kcal": 607.5,
+        "protein_g": 25.7,
+        "carbohydrates_g": 46.1,
+        "fat_g": 36.0
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "grilled chicken": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171477,
+      "candidate_description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Roasted chicken breast used as a proxy for grilled chicken. Assumed serving size, not measured from photograph."
+    },
+    "grilled salmon": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175168,
+      "candidate_description": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated USDA reference with assumed serving size. Actual preparation and portion may differ."
+    },
+    "guacamole": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "avocado",
+          "fdc_id": 171705,
+          "grams": 140,
+          "usda_description": "Avocados, raw, all commercial varieties"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 35,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 25,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "lemon_juice",
+          "fdc_id": 167747,
+          "grams": 15,
+          "usda_description": "Lemon juice, raw"
+        }
+      ],
+      "ingredient_weight_grams": 215,
+      "estimated_nutrients": {
+        "calories_kcal": 243.6,
+        "protein_g": 3.5,
+        "carbohydrates_g": 16.7,
+        "fat_g": 20.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "gulab jamun": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "whole_milk_powder",
+          "fdc_id": 170876,
+          "grams": 25,
+          "usda_description": "Milk, dry, whole, with added vitamin D"
+        },
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 35,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 35,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 103,
+      "estimated_nutrients": {
+        "calories_kcal": 449.2,
+        "protein_g": 11.2,
+        "carbohydrates_g": 69.8,
+        "fat_g": 15.6
+      },
+      "notes": "Milk powder and syrup/frying yields require review. Preparation and serving assumptions remain unvalidated."
+    },
+    "gyoza": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "pork",
+          "fdc_id": 168233,
+          "grams": 80,
+          "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+        },
+        {
+          "ingredient": "cabbage",
+          "fdc_id": 169976,
+          "grams": 50,
+          "usda_description": "Cabbage, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 6,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 181,
+      "estimated_nutrients": {
+        "calories_kcal": 384.7,
+        "protein_g": 29.5,
+        "carbohydrates_g": 35.1,
+        "fat_g": 14.9
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "hamburger": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": 170717,
+      "candidate_description": "McDONALD'S, Hamburger",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "hot and sour soup": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174808,
+      "candidate_description": "Soup, hot and sour, Chinese restaurant",
+      "serving_grams": 250,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "hot dog": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 85,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "pork_frankfurter",
+          "fdc_id": 172964,
+          "grams": 95,
+          "usda_description": "Frankfurter, pork"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 25,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        }
+      ],
+      "ingredient_weight_grams": 205,
+      "estimated_nutrients": {
+        "calories_kcal": 462.3,
+        "protein_g": 21.5,
+        "carbohydrates_g": 38.6,
+        "fat_g": 24.4
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "huevos rancheros": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 110,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 85,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 65,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 307,
+      "estimated_nutrients": {
+        "calories_kcal": 459.5,
+        "protein_g": 19.7,
+        "carbohydrates_g": 35.9,
+        "fat_g": 26.4
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "hummus": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174289,
+      "candidate_description": "Hummus, commercial",
+      "serving_grams": 100,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "ice cream": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": 172226,
+      "candidate_description": "Ice cream sandwich",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "idli": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice_flour",
+          "fdc_id": 169714,
+          "grams": 40,
+          "usda_description": "Rice flour, white, unenriched"
+        },
+        {
+          "ingredient": "black_gram",
+          "fdc_id": 172427,
+          "grams": 35,
+          "usda_description": "Mungo beans, mature seeds, cooked, boiled, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 75,
+      "estimated_nutrients": {
+        "calories_kcal": 183.2,
+        "protein_g": 5.0,
+        "carbohydrates_g": 38.5,
+        "fat_g": 0.8
+      },
+      "notes": "Dry fermented batter and cooked serving yield need correction. Preparation and serving assumptions remain unvalidated."
+    },
+    "jalebi": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 40,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 40,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 92,
+      "estimated_nutrients": {
+        "calories_kcal": 396.9,
+        "protein_g": 5.3,
+        "carbohydrates_g": 68.8,
+        "fat_g": 13.0
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "jeera rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 208,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 200
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "kheer": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 168063,
+      "candidate_description": "Restaurant, Latino, arroz con leche (rice pudding)",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Arroz con leche used as a rice pudding approximation. Serving size is assumed, not measured from the photo."
+    },
+    "khichdi": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 248,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 120
+        },
+        {
+          "ingredient": "lentils",
+          "fdc_id": 172421,
+          "grams": 120
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "laddu": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 40,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 25,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "ghee",
+          "fdc_id": 171314,
+          "grams": 15,
+          "usda_description": "Butter, Clarified butter (ghee)"
+        }
+      ],
+      "ingredient_weight_grams": 80,
+      "estimated_nutrients": {
+        "calories_kcal": 367.8,
+        "protein_g": 5.3,
+        "carbohydrates_g": 53.8,
+        "fat_g": 16.0
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "lasagna": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 169851,
+      "candidate_description": "OLIVE GARDEN, lasagna classico",
+      "serving_grams": 250,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "lemon rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 225,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 200
+        },
+        {
+          "ingredient": "lemon_juice",
+          "fdc_id": 167747,
+          "grams": 15
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe using USDA ingredient references. Spices, water, and some minor ingredients may be omitted. Ingredient quantities are assumed, not measured from the photo."
+    },
+    "lobster bisque": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "lobster",
+          "fdc_id": 174209,
+          "grams": 100,
+          "usda_description": "Crustaceans, lobster, northern, cooked, moist heat"
+        },
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 85,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 55,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 255,
+      "estimated_nutrients": {
+        "calories_kcal": 495.4,
+        "protein_g": 22.1,
+        "carbohydrates_g": 4.6,
+        "fat_g": 43.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "lobster roll sandwich": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "lobster",
+          "fdc_id": 174209,
+          "grams": 125,
+          "usda_description": "Crustaceans, lobster, northern, cooked, moist heat"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 90,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 20,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 235,
+      "estimated_nutrients": {
+        "calories_kcal": 468.9,
+        "protein_g": 33.5,
+        "carbohydrates_g": 39.5,
+        "fat_g": 19.2
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "macaroni and cheese": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 173342,
+      "candidate_description": "Macaroni and cheese, frozen entree",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Frozen macaroni-and-cheese entrée reference. Assumed serving size, not measured from photograph."
+    },
+    "macarons": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 65,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 35,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "almonds_proxy_for_almond_flour",
+          "fdc_id": 170567,
+          "grams": 35,
+          "usda_description": "Nuts, almonds"
+        },
+        {
+          "ingredient": "chocolate",
+          "fdc_id": 170272,
+          "grams": 25,
+          "usda_description": "Chocolate, dark, 60-69% cacao solids"
+        }
+      ],
+      "ingredient_weight_grams": 160,
+      "estimated_nutrients": {
+        "calories_kcal": 652.8,
+        "protein_g": 12.6,
+        "carbohydrates_g": 85.9,
+        "fat_g": 31.1
+      },
+      "notes": "Whole almonds approximate almond flour; cooked egg is not a correct meringue reference."
+    },
+    "masala dosa": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice_flour",
+          "fdc_id": 169714,
+          "grams": 55,
+          "usda_description": "Rice flour, white, unenriched"
+        },
+        {
+          "ingredient": "black_gram",
+          "fdc_id": 172427,
+          "grams": 30,
+          "usda_description": "Mungo beans, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 110,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 240,
+      "estimated_nutrients": {
+        "calories_kcal": 430.9,
+        "protein_g": 8.0,
+        "carbohydrates_g": 75.0,
+        "fat_g": 11.1
+      },
+      "notes": "Dry fermented batter and cooked serving yield need correction. Preparation and serving assumptions remain unvalidated."
+    },
+    "miso soup": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "miso_paste",
+          "fdc_id": 172442,
+          "grams": 20,
+          "usda_description": "Miso"
+        },
+        {
+          "ingredient": "tofu",
+          "fdc_id": 172448,
+          "grams": 60,
+          "usda_description": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)"
+        },
+        {
+          "ingredient": "mushrooms",
+          "fdc_id": 169252,
+          "grams": 40,
+          "usda_description": "Mushrooms, white, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 20,
+          "usda_description": "Onions, raw"
+        }
+      ],
+      "ingredient_weight_grams": 140,
+      "estimated_nutrients": {
+        "calories_kcal": 105.6,
+        "protein_g": 9.1,
+        "carbohydrates_g": 10.8,
+        "fat_g": 3.9
+      },
+      "notes": "Miso and tofu included; broth water and preparation remain approximate."
+    },
+    "mixed vegetable curry": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 322,
+      "recipe_ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 70
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 70
+        },
+        {
+          "ingredient": "green_peas",
+          "fdc_id": 170420,
+          "grams": 70
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 60
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe using USDA ingredient references. Spices, water, and some minor ingredients may be omitted. Ingredient quantities are assumed, not measured from the photo."
+    },
+    "mussels": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "mussels",
+          "fdc_id": 174217,
+          "grams": 180,
+          "usda_description": "Mollusks, mussel, blue, cooked, moist heat"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 12,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 30,
+          "usda_description": "Onions, raw"
+        }
+      ],
+      "ingredient_weight_grams": 222,
+      "estimated_nutrients": {
+        "calories_kcal": 407.6,
+        "protein_g": 43.3,
+        "carbohydrates_g": 16.1,
+        "fat_g": 17.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "mutton biryani": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "lamb",
+          "fdc_id": 172544,
+          "grams": 150,
+          "usda_description": "Lamb, ground, cooked, broiled"
+        },
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 180,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 50,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 435,
+      "estimated_nutrients": {
+        "calories_kcal": 856.1,
+        "protein_g": 43.8,
+        "carbohydrates_g": 67.3,
+        "fat_g": 45.1
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "mutton curry": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "lamb",
+          "fdc_id": 172544,
+          "grams": 170,
+          "usda_description": "Lamb, ground, cooked, broiled"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 90,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 65,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 340,
+      "estimated_nutrients": {
+        "calories_kcal": 655.9,
+        "protein_g": 43.6,
+        "carbohydrates_g": 9.7,
+        "fat_g": 48.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "naan": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171845,
+      "candidate_description": "Bread, naan, plain, commercially prepared, refrigerated",
+      "serving_grams": 90,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "nachos": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170336,
+      "candidate_description": "TACO BELL, Nachos",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "noodles": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 168919,
+      "candidate_description": "Noodles, egg, cooked, enriched, with added salt",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Plain cooked egg noodles; sauce and toppings excluded. Assumed serving size, not measured from photograph."
+    },
+    "oatmeal": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "oats",
+          "fdc_id": 173904,
+          "grams": 45,
+          "usda_description": "Cereals, oats, regular and quick, not fortified, dry"
+        },
+        {
+          "ingredient": "milk",
+          "fdc_id": 172217,
+          "grams": 180,
+          "usda_description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+        },
+        {
+          "ingredient": "banana",
+          "fdc_id": 173944,
+          "grams": 50,
+          "usda_description": "Bananas, raw"
+        }
+      ],
+      "ingredient_weight_grams": 275,
+      "estimated_nutrients": {
+        "calories_kcal": 324.9,
+        "protein_g": 12.1,
+        "carbohydrates_g": 50.5,
+        "fat_g": 9.0
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "omelette": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Needs curated alias, reference, or ingredient-based recipe"
+    },
+    "onion rings": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 169844,
+      "candidate_description": "DENNY'S, onion rings",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "oysters": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "oysters",
+          "fdc_id": 174219,
+          "grams": 120,
+          "usda_description": "Mollusks, oyster, Pacific, raw"
+        },
+        {
+          "ingredient": "lemon_juice",
+          "fdc_id": 167747,
+          "grams": 15,
+          "usda_description": "Lemon juice, raw"
+        }
+      ],
+      "ingredient_weight_grams": 135,
+      "estimated_nutrients": {
+        "calories_kcal": 100.5,
+        "protein_g": 11.4,
+        "carbohydrates_g": 7.0,
+        "fat_g": 2.8
+      },
+      "notes": "Raw oyster reference only. Preparation and serving assumptions remain unvalidated."
+    },
+    "pad thai": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cooked_rice_noodles",
+          "fdc_id": 168914,
+          "grams": 180,
+          "usda_description": "Rice noodles, cooked"
+        },
+        {
+          "ingredient": "shrimp",
+          "fdc_id": 175180,
+          "grams": 100,
+          "usda_description": "Crustaceans, shrimp, cooked"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 55,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 385,
+      "estimated_nutrients": {
+        "calories_kcal": 524.7,
+        "protein_g": 33.4,
+        "carbohydrates_g": 47.0,
+        "fat_g": 22.1
+      },
+      "notes": "Cooked rice noodles used; sauces and garnishes remain unmodeled."
+    },
+    "paella": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 180,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "shrimp",
+          "fdc_id": 175180,
+          "grams": 85,
+          "usda_description": "Crustaceans, shrimp, cooked"
+        },
+        {
+          "ingredient": "chicken",
+          "fdc_id": 171477,
+          "grams": 70,
+          "usda_description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 55,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 402,
+      "estimated_nutrients": {
+        "calories_kcal": 587.4,
+        "protein_g": 48.4,
+        "carbohydrates_g": 63.4,
+        "fat_g": 15.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "pakora": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "chickpea_flour",
+          "fdc_id": 174288,
+          "grams": 45,
+          "usda_description": "Chickpea flour (besan)"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 80,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 60,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 200,
+      "estimated_nutrients": {
+        "calories_kcal": 391.0,
+        "protein_g": 12.1,
+        "carbohydrates_g": 45.6,
+        "fat_g": 18.2
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "palak paneer": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "spinach",
+          "fdc_id": 168463,
+          "grams": 160,
+          "usda_description": "Spinach, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "paneer",
+          "fdc_id": 172223,
+          "grams": 110,
+          "usda_description": "Cheese, fresh, queso fresco"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 50,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 372,
+      "estimated_nutrients": {
+        "calories_kcal": 496.8,
+        "protein_g": 25.6,
+        "carbohydrates_g": 15.0,
+        "fat_g": 38.7
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "pancakes": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175009,
+      "candidate_description": "Pancakes, plain, prepared from recipe",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Curated USDA reference with assumed serving size. Actual preparation and portion may differ."
+    },
+    "paneer butter masala": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "paneer",
+          "fdc_id": 172223,
+          "grams": 140,
+          "usda_description": "Cheese, fresh, queso fresco"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 100,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 40,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40,
+          "usda_description": "Onions, raw"
+        }
+      ],
+      "ingredient_weight_grams": 335,
+      "estimated_nutrients": {
+        "calories_kcal": 696.1,
+        "protein_g": 28.0,
+        "carbohydrates_g": 13.1,
+        "fat_g": 60.1
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "paneer tikka": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "paneer",
+          "fdc_id": 172223,
+          "grams": 160,
+          "usda_description": "Cheese, fresh, queso fresco"
+        },
+        {
+          "ingredient": "yogurt",
+          "fdc_id": 171284,
+          "grams": 45,
+          "usda_description": "Yogurt, plain, whole milk"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 252,
+      "estimated_nutrients": {
+        "calories_kcal": 625.9,
+        "protein_g": 30.9,
+        "carbohydrates_g": 10.1,
+        "fat_g": 51.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "panna cotta": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 125,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "milk",
+          "fdc_id": 172217,
+          "grams": 65,
+          "usda_description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 35,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "unsweetened_gelatin",
+          "fdc_id": 169599,
+          "grams": 5,
+          "usda_description": "Gelatins, dry powder, unsweetened"
+        }
+      ],
+      "ingredient_weight_grams": 230,
+      "estimated_nutrients": {
+        "calories_kcal": 616.8,
+        "protein_g": 9.9,
+        "carbohydrates_g": 41.7,
+        "fat_g": 47.2
+      },
+      "notes": "Gelatin added; setting liquid and serving yield need review. Preparation and serving assumptions remain unvalidated."
+    },
+    "paratha": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 102,
+      "recipe_ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 90
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "pasta": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 169751,
+      "candidate_description": "Pasta, cooked, enriched, with added salt",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Curated USDA reference with assumed serving size. Actual preparation and portion may differ."
+    },
+    "pav bhaji": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 160,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "green_peas",
+          "fdc_id": 170420,
+          "grams": 55,
+          "usda_description": "Peas, green, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 70,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 45,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 90,
+          "usda_description": "Bread, white wheat"
+        }
+      ],
+      "ingredient_weight_grams": 435,
+      "estimated_nutrients": {
+        "calories_kcal": 537.8,
+        "protein_g": 16.8,
+        "carbohydrates_g": 87.3,
+        "fat_g": 14.5
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "peking duck": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "duck",
+          "fdc_id": 172411,
+          "grams": 170,
+          "usda_description": "Duck, domesticated, meat only, cooked, roasted"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 65,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "honey",
+          "fdc_id": 169640,
+          "grams": 15,
+          "usda_description": "Honey"
+        }
+      ],
+      "ingredient_weight_grams": 250,
+      "estimated_nutrients": {
+        "calories_kcal": 542.0,
+        "protein_g": 46.9,
+        "carbohydrates_g": 40.9,
+        "fat_g": 20.4
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "pho": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cooked_rice_noodles",
+          "fdc_id": 168914,
+          "grams": 180,
+          "usda_description": "Rice noodles, cooked"
+        },
+        {
+          "ingredient": "cooked_beef",
+          "fdc_id": 171794,
+          "grams": 100,
+          "usda_description": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        }
+      ],
+      "ingredient_weight_grams": 315,
+      "estimated_nutrients": {
+        "calories_kcal": 438.4,
+        "protein_g": 32.1,
+        "carbohydrates_g": 46.5,
+        "fat_g": 12.4
+      },
+      "notes": "Cooked noodles used; broth, beef cut, and seasoning remain approximate."
+    },
+    "pizza": {
+      "method": "existing_reference",
+      "approved": true,
+      "candidate_fdc_id": 172041,
+      "candidate_description": "PIZZA HUT 12\" Cheese Pizza, Pan Crust",
+      "serving_grams": null,
+      "recipe_ingredients": [],
+      "notes": "Not approved: verify dish, preparation, serving size, and ingredients"
+    },
+    "plain dosa": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice_flour",
+          "fdc_id": 169714,
+          "grams": 55,
+          "usda_description": "Rice flour, white, unenriched"
+        },
+        {
+          "ingredient": "black_gram",
+          "fdc_id": 172427,
+          "grams": 30,
+          "usda_description": "Mungo beans, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 95,
+      "estimated_nutrients": {
+        "calories_kcal": 321.2,
+        "protein_g": 5.5,
+        "carbohydrates_g": 49.6,
+        "fat_g": 10.9
+      },
+      "notes": "Dry fermented batter and cooked serving yield need correction. Preparation and serving assumptions remain unvalidated."
+    },
+    "plain rice": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 200,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 200
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "poha": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice_proxy_for_flattened_rice",
+          "fdc_id": 169712,
+          "grams": 180,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 60,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 35,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 287,
+      "estimated_nutrients": {
+        "calories_kcal": 444.1,
+        "protein_g": 7.3,
+        "carbohydrates_g": 76.3,
+        "fat_g": 12.6
+      },
+      "notes": "Cooked rice remains a proxy; flattened rice is unavailable."
+    },
+    "pongal": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 140,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "lentils",
+          "fdc_id": 172421,
+          "grams": 90,
+          "usda_description": "Lentils, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "ghee",
+          "fdc_id": 171314,
+          "grams": 15,
+          "usda_description": "Butter, Clarified butter (ghee)"
+        }
+      ],
+      "ingredient_weight_grams": 245,
+      "estimated_nutrients": {
+        "calories_kcal": 450.8,
+        "protein_g": 12.6,
+        "carbohydrates_g": 65.5,
+        "fat_g": 15.7
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "pork chop": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "pork",
+          "fdc_id": 168233,
+          "grams": 190,
+          "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 198,
+      "estimated_nutrients": {
+        "calories_kcal": 467.8,
+        "protein_g": 54.4,
+        "carbohydrates_g": 0.0,
+        "fat_g": 26.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "poutine": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 200,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "mozzarella",
+          "fdc_id": 170845,
+          "grams": 75,
+          "usda_description": "Cheese, mozzarella, whole milk"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 305,
+      "estimated_nutrients": {
+        "calories_kcal": 638.4,
+        "protein_g": 20.5,
+        "carbohydrates_g": 42.1,
+        "fat_g": 44.0
+      },
+      "notes": "Traditional cheese curds unavailable; mozzarella is a proxy. Preparation and serving assumptions remain unvalidated."
+    },
+    "prime rib": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 168679,
+      "candidate_description": "Beef, rib, whole (ribs 6-12), separable lean and fat, trimmed to 1/8\" fat, prime, cooked, roasted",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Cooked prime-grade beef rib roast. Serving size is assumed, not measured from the photo."
+    },
+    "pulao": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 230,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 180
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe with assumed ingredient quantities. Spices and minor ingredients are omitted. Not measured from photograph."
+    },
+    "pulled pork sandwich": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "pork",
+          "fdc_id": 168233,
+          "grams": 145,
+          "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 95,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "honey",
+          "fdc_id": 169640,
+          "grams": 15,
+          "usda_description": "Honey"
+        }
+      ],
+      "ingredient_weight_grams": 295,
+      "estimated_nutrients": {
+        "calories_kcal": 582.0,
+        "protein_g": 52.1,
+        "carbohydrates_g": 55.7,
+        "fat_g": 16.1
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "puri": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 55,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 67,
+      "estimated_nutrients": {
+        "calories_kcal": 293.1,
+        "protein_g": 7.3,
+        "carbohydrates_g": 39.6,
+        "fat_g": 13.4
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "rajma": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 280,
+      "recipe_ingredients": [
+        {
+          "ingredient": "kidney_beans",
+          "fdc_id": 175194,
+          "grams": 160
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 70
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10
+        }
+      ],
+      "notes": "Illustrative recipe using USDA ingredient references. Spices, water, and some minor ingredients may be omitted. Ingredient quantities are assumed, not measured from the photo."
+    },
+    "ramen": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cooked_egg_noodles_proxy",
+          "fdc_id": 168919,
+          "grams": 180,
+          "usda_description": "Noodles, egg, cooked, enriched, with added salt"
+        },
+        {
+          "ingredient": "pork",
+          "fdc_id": 168233,
+          "grams": 85,
+          "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 55,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "mushrooms",
+          "fdc_id": 169252,
+          "grams": 45,
+          "usda_description": "Mushrooms, white, cooked, boiled, drained, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 365,
+      "estimated_nutrients": {
+        "calories_kcal": 523.4,
+        "protein_g": 39.3,
+        "carbohydrates_g": 48.0,
+        "fat_g": 18.5
+      },
+      "notes": "Cooked egg noodles are a proxy; broth and seasoning remain unmodeled."
+    },
+    "rasam": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 90,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "lentils",
+          "fdc_id": 172421,
+          "grams": 35,
+          "usda_description": "Lentils, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 5,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 130,
+      "estimated_nutrients": {
+        "calories_kcal": 101.0,
+        "protein_g": 4.0,
+        "carbohydrates_g": 10.7,
+        "fat_g": 5.2
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "rava dosa": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "semolina",
+          "fdc_id": 168933,
+          "grams": 50,
+          "usda_description": "Semolina, unenriched"
+        },
+        {
+          "ingredient": "rice_flour",
+          "fdc_id": 169714,
+          "grams": 30,
+          "usda_description": "Rice flour, white, unenriched"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 30,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 120,
+      "estimated_nutrients": {
+        "calories_kcal": 390.2,
+        "protein_g": 8.5,
+        "carbohydrates_g": 63.3,
+        "fat_g": 11.0
+      },
+      "notes": "Batter hydration and cooking yield need correction. Preparation and serving assumptions remain unvalidated."
+    },
+    "ravioli": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 169038,
+      "candidate_description": "Restaurant, Italian, cheese ravioli with marinara sauce",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Cheese ravioli with marinara sauce. Serving size is assumed, not measured from the photo."
+    },
+    "red velvet cake": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 40,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 30,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 40,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 18,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "cocoa",
+          "fdc_id": 169593,
+          "grams": 10,
+          "usda_description": "Cocoa, dry powder, unsweetened"
+        }
+      ],
+      "ingredient_weight_grams": 138,
+      "estimated_nutrients": {
+        "calories_kcal": 465.6,
+        "protein_g": 11.6,
+        "carbohydrates_g": 64.8,
+        "fat_g": 21.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "risotto": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 185,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "mushrooms",
+          "fdc_id": 169252,
+          "grams": 75,
+          "usda_description": "Mushrooms, white, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 20,
+          "usda_description": "Butter, without salt"
+        },
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 25,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        }
+      ],
+      "ingredient_weight_grams": 305,
+      "estimated_nutrients": {
+        "calories_kcal": 544.5,
+        "protein_g": 13.4,
+        "carbohydrates_g": 67.5,
+        "fat_g": 25.4
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "roti": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 171844,
+      "candidate_description": "Bread, chapati or roti, plain, commercially prepared",
+      "serving_grams": 60,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    },
+    "salad": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "lettuce",
+          "fdc_id": 169249,
+          "grams": 100,
+          "usda_description": "Lettuce, green leaf, raw"
+        },
+        {
+          "ingredient": "cucumber",
+          "fdc_id": 168409,
+          "grams": 75,
+          "usda_description": "Cucumber, with peel, raw"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 90,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 40,
+          "usda_description": "Carrots, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 317,
+      "estimated_nutrients": {
+        "calories_kcal": 162.5,
+        "protein_g": 3.0,
+        "carbohydrates_g": 12.5,
+        "fat_g": 12.4
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "sambar": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "lentils",
+          "fdc_id": 172421,
+          "grams": 110,
+          "usda_description": "Lentils, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 75,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 45,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 50,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 288,
+      "estimated_nutrients": {
+        "calories_kcal": 273.3,
+        "protein_g": 12.1,
+        "carbohydrates_g": 39.4,
+        "fat_g": 8.6
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "samosa": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 110,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "green_peas",
+          "fdc_id": 170420,
+          "grams": 35,
+          "usda_description": "Peas, green, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 205,
+      "estimated_nutrients": {
+        "calories_kcal": 410.7,
+        "protein_g": 9.9,
+        "carbohydrates_g": 60.0,
+        "fat_g": 16.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "sandwich": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 170706,
+      "candidate_description": "Fast foods, submarine sandwich, turkey breast on white bread with lettuce and tomato",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Turkey submarine sandwich; actual sandwich fillings may differ. Assumed serving size, not measured from photograph."
+    },
+    "sashimi": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175159,
+      "candidate_description": "Fish, tuna, fresh, yellowfin, raw",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Raw yellowfin tuna; other sashimi fish differ. Serving size is assumed, not measured from the photo."
+    },
+    "scallops": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "fried_scallops",
+          "fdc_id": 174221,
+          "grams": 160,
+          "usda_description": "Mollusks, scallop, mixed species, cooked, breaded and fried"
+        }
+      ],
+      "ingredient_weight_grams": 160,
+      "estimated_nutrients": {
+        "calories_kcal": 345.6,
+        "protein_g": 28.9,
+        "carbohydrates_g": 16.2,
+        "fat_g": 17.5
+      },
+      "notes": "Estimate represents breaded fried scallops, not plain scallops."
+    },
+    "scrambled eggs": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 172187,
+      "candidate_description": "Egg, whole, cooked, scrambled",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated USDA reference with assumed serving size. Actual preparation and portion may differ."
+    },
+    "seaweed salad": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "raw_wakame",
+          "fdc_id": 170496,
+          "grams": 100,
+          "usda_description": "Seaweed, wakame, raw"
+        },
+        {
+          "ingredient": "cucumber",
+          "fdc_id": 168409,
+          "grams": 40,
+          "usda_description": "Cucumber, with peel, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 150,
+      "estimated_nutrients": {
+        "calories_kcal": 139.4,
+        "protein_g": 3.3,
+        "carbohydrates_g": 10.6,
+        "fat_g": 10.7
+      },
+      "notes": "Raw wakame used; hydration and dressing remain approximate."
+    },
+    "shrimp and grits": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "shrimp",
+          "fdc_id": 175180,
+          "grams": 140,
+          "usda_description": "Crustaceans, shrimp, cooked"
+        },
+        {
+          "ingredient": "cooked_corn_grits",
+          "fdc_id": 171655,
+          "grams": 180,
+          "usda_description": "Cereals, corn grits, white, regular and quick, enriched, cooked with water, without salt"
+        },
+        {
+          "ingredient": "milk",
+          "fdc_id": 172217,
+          "grams": 40,
+          "usda_description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+        },
+        {
+          "ingredient": "butter",
+          "fdc_id": 173430,
+          "grams": 15,
+          "usda_description": "Butter, without salt"
+        }
+      ],
+      "ingredient_weight_grams": 375,
+      "estimated_nutrients": {
+        "calories_kcal": 398.3,
+        "protein_g": 38.0,
+        "carbohydrates_g": 28.8,
+        "fat_g": 14.7
+      },
+      "notes": "Cooked grits portion used; dairy and seasoning remain approximate."
+    },
+    "spaghetti": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 169751,
+      "candidate_description": "Pasta, cooked, enriched, with added salt",
+      "serving_grams": 200,
+      "recipe_ingredients": [],
+      "notes": "Curated USDA reference with assumed serving size. Actual preparation and portion may differ."
+    },
+    "spaghetti bolognese": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cooked_spinach_spaghetti",
+          "fdc_id": 168912,
+          "grams": 85,
+          "usda_description": "Spaghetti, spinach, cooked"
+        },
+        {
+          "ingredient": "beef",
+          "fdc_id": 171794,
+          "grams": 110,
+          "usda_description": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 110,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 357,
+      "estimated_nutrients": {
+        "calories_kcal": 505.4,
+        "protein_g": 36.7,
+        "carbohydrates_g": 30.4,
+        "fat_g": 25.9
+      },
+      "notes": "Spinach spaghetti is a proxy for standard pasta. Preparation and serving assumptions remain unvalidated."
+    },
+    "spaghetti carbonara": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "cooked_spinach_spaghetti",
+          "fdc_id": 168912,
+          "grams": 85,
+          "usda_description": "Spaghetti, spinach, cooked"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 60,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "pork",
+          "fdc_id": 168233,
+          "grams": 55,
+          "usda_description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+        },
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 25,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        }
+      ],
+      "ingredient_weight_grams": 225,
+      "estimated_nutrients": {
+        "calories_kcal": 418.6,
+        "protein_g": 31.7,
+        "carbohydrates_g": 23.5,
+        "fat_g": 21.2
+      },
+      "notes": "Spinach spaghetti is a proxy for standard pasta. Preparation and serving assumptions remain unvalidated."
+    },
+    "spring rolls": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice_flour",
+          "fdc_id": 169714,
+          "grams": 45,
+          "usda_description": "Rice flour, white, unenriched"
+        },
+        {
+          "ingredient": "cabbage",
+          "fdc_id": 169976,
+          "grams": 65,
+          "usda_description": "Cabbage, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 40,
+          "usda_description": "Carrots, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 160,
+      "estimated_nutrients": {
+        "calories_kcal": 282.1,
+        "protein_g": 3.8,
+        "carbohydrates_g": 42.9,
+        "fat_g": 10.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "steak": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 167673,
+      "candidate_description": "DENNY'S, top sirloin steak",
+      "serving_grams": 180,
+      "recipe_ingredients": [],
+      "notes": "Restaurant sirloin steak reference; cuts vary. Serving size is assumed, not measured from the photo."
+    },
+    "strawberry shortcake": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 40,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "strawberries",
+          "fdc_id": 167762,
+          "grams": 100,
+          "usda_description": "Strawberries, raw"
+        },
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 40,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 25,
+          "usda_description": "Sugars, granulated"
+        }
+      ],
+      "ingredient_weight_grams": 205,
+      "estimated_nutrients": {
+        "calories_kcal": 400.8,
+        "protein_g": 7.1,
+        "carbohydrates_g": 62.6,
+        "fat_g": 15.7
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "sushi": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 140,
+          "usda_description": "Rice, white, steamed, Chinese restaurant"
+        },
+        {
+          "ingredient": "tuna",
+          "fdc_id": 175159,
+          "grams": 75,
+          "usda_description": "Fish, tuna, fresh, yellowfin, raw"
+        },
+        {
+          "ingredient": "cucumber",
+          "fdc_id": 168409,
+          "grams": 30,
+          "usda_description": "Cucumber, with peel, raw"
+        }
+      ],
+      "ingredient_weight_grams": 245,
+      "estimated_nutrients": {
+        "calories_kcal": 297.6,
+        "protein_g": 23.0,
+        "carbohydrates_g": 48.5,
+        "fat_g": 0.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "tacos": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "beef",
+          "fdc_id": 171794,
+          "grams": 100,
+          "usda_description": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 50,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "lettuce",
+          "fdc_id": 169249,
+          "grams": 35,
+          "usda_description": "Lettuce, green leaf, raw"
+        },
+        {
+          "ingredient": "cheddar",
+          "fdc_id": 173414,
+          "grams": 30,
+          "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+        }
+      ],
+      "ingredient_weight_grams": 260,
+      "estimated_nutrients": {
+        "calories_kcal": 518.1,
+        "protein_g": 42.2,
+        "carbohydrates_g": 36.4,
+        "fat_g": 23.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "takoyaki": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 45,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "raw_octopus",
+          "fdc_id": 174218,
+          "grams": 65,
+          "usda_description": "Mollusks, octopus, common, raw"
+        },
+        {
+          "ingredient": "egg",
+          "fdc_id": 172185,
+          "grams": 40,
+          "usda_description": "Egg, whole, cooked, omelet"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 8,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 158,
+      "estimated_nutrients": {
+        "calories_kcal": 338.6,
+        "protein_g": 19.9,
+        "carbohydrates_g": 34.1,
+        "fat_g": 14.5
+      },
+      "notes": "Raw octopus reference; cooking yield requires review. Preparation and serving assumptions remain unvalidated."
+    },
+    "tandoori chicken": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "fdc_id": 171477,
+          "grams": 190,
+          "usda_description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
+        },
+        {
+          "ingredient": "yogurt",
+          "fdc_id": 171284,
+          "grams": 50,
+          "usda_description": "Yogurt, plain, whole milk"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 250,
+      "estimated_nutrients": {
+        "calories_kcal": 432.4,
+        "protein_g": 60.7,
+        "carbohydrates_g": 2.3,
+        "fat_g": 18.4
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "tiramisu": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "ladyfingers",
+          "fdc_id": 174959,
+          "grams": 70,
+          "usda_description": "Cookies, ladyfingers, with lemon juice and rind"
+        },
+        {
+          "ingredient": "cream",
+          "fdc_id": 170859,
+          "grams": 95,
+          "usda_description": "Cream, fluid, heavy whipping"
+        },
+        {
+          "ingredient": "sugar",
+          "fdc_id": 169655,
+          "grams": 35,
+          "usda_description": "Sugars, granulated"
+        },
+        {
+          "ingredient": "cocoa",
+          "fdc_id": 169593,
+          "grams": 12,
+          "usda_description": "Cocoa, dry powder, unsweetened"
+        }
+      ],
+      "ingredient_weight_grams": 212,
+      "estimated_nutrients": {
+        "calories_kcal": 741.3,
+        "protein_g": 12.5,
+        "carbohydrates_g": 86.4,
+        "fat_g": 42.3
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation."
+    },
+    "toast": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 174925,
+      "candidate_description": "Bread, white, commercially prepared, toasted",
+      "serving_grams": 60,
+      "recipe_ingredients": [],
+      "notes": "Curated USDA reference with assumed serving size. Actual preparation and portion may differ."
+    },
+    "tuna tartare": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175159,
+      "candidate_description": "Fish, tuna, fresh, yellowfin, raw",
+      "serving_grams": 150,
+      "recipe_ingredients": [],
+      "notes": "Raw yellowfin tuna only; dressing and garnishes excluded. Serving size is assumed, not measured from the photo."
+    },
+    "upma": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "semolina",
+          "fdc_id": 168933,
+          "grams": 60,
+          "usda_description": "Semolina, unenriched"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 45,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 40,
+          "usda_description": "Carrots, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "green_peas",
+          "fdc_id": 170420,
+          "grams": 35,
+          "usda_description": "Peas, green, cooked, boiled, drained, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 190,
+      "estimated_nutrients": {
+        "calories_kcal": 365.8,
+        "protein_g": 10.3,
+        "carbohydrates_g": 56.7,
+        "fat_g": 10.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "uttapam": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "rice_flour",
+          "fdc_id": 169714,
+          "grams": 55,
+          "usda_description": "Rice flour, white, unenriched"
+        },
+        {
+          "ingredient": "black_gram",
+          "fdc_id": 172427,
+          "grams": 30,
+          "usda_description": "Mungo beans, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 45,
+          "usda_description": "Onions, raw"
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 40,
+          "usda_description": "Tomatoes, red, ripe, cooked"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 10,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 180,
+      "estimated_nutrients": {
+        "calories_kcal": 346.4,
+        "protein_g": 6.4,
+        "carbohydrates_g": 55.4,
+        "fat_g": 11.0
+      },
+      "notes": "Dry fermented batter and cooked serving yield need correction. Preparation and serving assumptions remain unvalidated."
+    },
+    "vada": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "black_gram",
+          "fdc_id": 172427,
+          "grams": 90,
+          "usda_description": "Mungo beans, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 105,
+      "estimated_nutrients": {
+        "calories_kcal": 227.1,
+        "protein_g": 6.8,
+        "carbohydrates_g": 16.5,
+        "fat_g": 15.5
+      },
+      "notes": "Soaked lentils, frying absorption, and cooked yield need correction. Preparation and serving assumptions remain unvalidated."
+    },
+    "vada pav": {
+      "method": "assumed_recipe",
+      "approved": false,
+      "serving_grams": null,
+      "ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 130,
+          "usda_description": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "ingredient": "wheat_flour",
+          "fdc_id": 168893,
+          "grams": 30,
+          "usda_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "ingredient": "bread",
+          "fdc_id": 167532,
+          "grams": 90,
+          "usda_description": "Bread, white wheat"
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 15,
+          "usda_description": "Oil, vegetable, soybean, refined"
+        }
+      ],
+      "ingredient_weight_grams": 265,
+      "estimated_nutrients": {
+        "calories_kcal": 561.9,
+        "protein_g": 16.0,
+        "carbohydrates_g": 87.3,
+        "fat_g": 17.8
+      },
+      "notes": "Recipe quantities, preparation, and serving yield still require validation. Preparation and serving assumptions remain unvalidated."
+    },
+    "vegetable biryani": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 342,
+      "recipe_ingredients": [
+        {
+          "ingredient": "rice",
+          "fdc_id": 169712,
+          "grams": 170
+        },
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 40
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 40
+        },
+        {
+          "ingredient": "green_peas",
+          "fdc_id": 170420,
+          "grams": 40
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 12
+        }
+      ],
+      "notes": "Illustrative recipe using USDA ingredient references. Spices, water, and some minor ingredients may be omitted. Ingredient quantities are assumed, not measured from the photo."
+    },
+    "vegetable soup": {
+      "method": "assumed_recipe",
+      "approved": true,
+      "candidate_fdc_id": null,
+      "candidate_description": "",
+      "serving_grams": 295,
+      "recipe_ingredients": [
+        {
+          "ingredient": "potato",
+          "fdc_id": 170114,
+          "grams": 60
+        },
+        {
+          "ingredient": "carrots",
+          "fdc_id": 170394,
+          "grams": 60
+        },
+        {
+          "ingredient": "green_peas",
+          "fdc_id": 170420,
+          "grams": 50
+        },
+        {
+          "ingredient": "tomato",
+          "fdc_id": 170050,
+          "grams": 80
+        },
+        {
+          "ingredient": "onion",
+          "fdc_id": 170000,
+          "grams": 40
+        },
+        {
+          "ingredient": "vegetable_oil",
+          "fdc_id": 172370,
+          "grams": 5
+        }
+      ],
+      "notes": "Illustrative recipe using USDA ingredient references. Spices, water, and some minor ingredients may be omitted. Ingredient quantities are assumed, not measured from the photo."
+    },
+    "waffles": {
+      "method": "usda_reference",
+      "approved": true,
+      "candidate_fdc_id": 175039,
+      "candidate_description": "Waffles, plain, prepared from recipe",
+      "serving_grams": 120,
+      "recipe_ingredients": [],
+      "notes": "Curated approximate USDA reference. Serving size is assumed, not measured from image."
+    }
+  }
+}

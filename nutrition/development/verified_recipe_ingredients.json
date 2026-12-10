@@ -1,0 +1,112 @@
+{
+  "rice": {
+    "fdc_id": 169712,
+    "description": "Rice, white, steamed, Chinese restaurant",
+    "per_100g": {
+      "calories_kcal": 151.0,
+      "protein_g": 3.2,
+      "carbohydrates_g": 33.88,
+      "fat_g": 0.27
+    }
+  },
+  "chicken": {
+    "fdc_id": 171477,
+    "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "per_100g": {
+      "calories_kcal": 165.0,
+      "protein_g": 31.02,
+      "carbohydrates_g": 0.0,
+      "fat_g": 3.57
+    }
+  },
+  "potato": {
+    "fdc_id": 170114,
+    "description": "Potatoes, boiled, cooked in skin, flesh, with salt",
+    "per_100g": {
+      "calories_kcal": 87.0,
+      "protein_g": 1.87,
+      "carbohydrates_g": 20.13,
+      "fat_g": 0.1
+    }
+  },
+  "wheat_flour": {
+    "fdc_id": 168893,
+    "description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",
+    "per_100g": {
+      "calories_kcal": 340.0,
+      "protein_g": 13.21,
+      "carbohydrates_g": 71.97,
+      "fat_g": 2.5
+    }
+  },
+  "chickpeas": {
+    "fdc_id": 173799,
+    "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt",
+    "per_100g": {
+      "calories_kcal": 164.0,
+      "protein_g": 8.86,
+      "carbohydrates_g": 27.42,
+      "fat_g": 2.59
+    }
+  },
+  "lentils": {
+    "fdc_id": 172421,
+    "description": "Lentils, mature seeds, cooked, boiled, without salt",
+    "per_100g": {
+      "calories_kcal": 116.0,
+      "protein_g": 9.02,
+      "carbohydrates_g": 20.13,
+      "fat_g": 0.38
+    }
+  },
+  "milk": {
+    "fdc_id": 172217,
+    "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+    "per_100g": {
+      "calories_kcal": 61.0,
+      "protein_g": 3.15,
+      "carbohydrates_g": 4.78,
+      "fat_g": 3.27
+    }
+  },
+  "egg": {
+    "fdc_id": 172185,
+    "description": "Egg, whole, cooked, omelet",
+    "per_100g": {
+      "calories_kcal": 154.0,
+      "protein_g": 10.57,
+      "carbohydrates_g": 0.64,
+      "fat_g": 11.66
+    }
+  },
+  "vegetable_oil": {
+    "fdc_id": 172370,
+    "description": "Oil, vegetable, soybean, refined",
+    "per_100g": {
+      "calories_kcal": 884.0,
+      "protein_g": 0.0,
+      "carbohydrates_g": 0.0,
+      "fat_g": 100.0
+    }
+  },
+  "tomato": {
+    "fdc_id": 170050,
+    "description": "Tomatoes, red, ripe, cooked",
+    "per_100g": {
+      "calories_kcal": 18.0,
+      "protein_g": 0.95,
+      "carbohydrates_g": 4.01,
+      "fat_g": 0.11
+    }
+  },
+  "onion": {
+    "fdc_id": 170000,
+    "description": "Onions, raw",
+    "per_100g": {
+      "calories_kcal": 40.0,
+      "protein_g": 1.1,
+      "carbohydrates_g": 9.34,
+      "fat_g": 0.1
+    }
+  }
+}

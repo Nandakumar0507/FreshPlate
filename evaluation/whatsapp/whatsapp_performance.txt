@@ -1,0 +1,52 @@
+Input type: Text
+Backend response time: 19 ms
+Reply submission time: 257 ms
+Bot processing time: 276 ms
+Request: SUCCESS
+Input type: Food image
+Image bytes: 60609
+Backend response time: 14849 ms
+Reply submission time: 19 ms
+Bot processing time: 15259 ms
+Request: SUCCESS
+Input type: Text
+Backend response time: 3687 ms
+Reply submission time: 51 ms
+Bot processing time: 3738 ms
+Request: SUCCESS
+Input type: Text
+Backend response time: 13477 ms
+Reply submission time: 16 ms
+Bot processing time: 13495 ms
+Request: SUCCESS
+Input type: Text
+Backend response time: 13 ms
+Reply submission time: 14 ms
+Bot processing time: 28 ms
+Request: SUCCESS
+Input type: Text
+Backend response time: 11 ms
+Reply submission time: 22 ms
+Bot processing time: 37 ms
+Request: SUCCESS
+Input type: Food image
+Image bytes: 206371
+Backend response time: 12408 ms
+Reply submission time: 23 ms
+Bot processing time: 13013 ms
+Request: SUCCESS
+Input type: Text
+Backend response time: 3687 ms
+Reply submission time: 18 ms
+Bot processing time: 3706 ms
+Request: SUCCESS
+Input type: Text
+Backend response time: 9 ms
+Reply submission time: 202 ms
+Bot processing time: 212 ms
+Request: SUCCESS
+Input type: Text
+Backend response time: 3 ms
+Reply submission time: 10 ms
+Bot processing time: 13 ms
+Request: SUCCESS

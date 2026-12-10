@@ -1,0 +1,75 @@
+{
+  "HEALTH": {
+    "status": "ok",
+    "device": "RMX5051",
+    "execution": "android",
+    "job_id": "98e912dcd9d544abab68f76488de84fe",
+    "elapsed_ms": 6,
+    "round_trip_ms": 1524.38
+  },
+  "CHICKEN BIRYANI NUTRITION": {
+    "status": "ok",
+    "food_name": "chicken biryani",
+    "serving_grams": 250,
+    "calories_kcal": 464.35,
+    "protein_g": 27.569000000000003,
+    "carbohydrates_g": 45.072,
+    "fat_g": 18.1255,
+    "method": "existing_recipe",
+    "preliminary_recipe": false,
+    "source": "Offline USDA FoodData Central",
+    "note": "Approximate values based on reference servings or assumed recipes. Portion size is not measured from the photograph.",
+    "job_id": "9a74794f3d6e4c75b07421486236fe03",
+    "elapsed_ms": 528,
+    "round_trip_ms": 3520.13
+  },
+  "PIZZA NUTRITION": {
+    "status": "ok",
+    "food_name": "pizza",
+    "serving_grams": 150,
+    "calories_kcal": 420,
+    "protein_g": 17.595,
+    "carbohydrates_g": 44.894999999999996,
+    "fat_g": 18.84,
+    "method": "existing_reference",
+    "preliminary_recipe": false,
+    "source": "Offline USDA FoodData Central",
+    "note": "Approximate values based on reference servings or assumed recipes. Portion size is not measured from the photograph.",
+    "job_id": "d5ac5b1a226f4167979133ee407cd364",
+    "elapsed_ms": 397,
+    "round_trip_ms": 3327.87
+  },
+  "UNSUPPORTED FOOD": {
+    "status": "unsupported_food",
+    "food_name": "unknown_test_food",
+    "job_id": "90bf0d95a81347a5802c5a483a8de10b",
+    "elapsed_ms": 443,
+    "round_trip_ms": 3466.14
+  },
+  "IMAGE RECOGNITION": {
+    "status": "ok",
+    "food_name": "pizza",
+    "model": "MobileCLIP2",
+    "similarity": 0.2829607129096985,
+    "requires_confirmation": true,
+    "job_id": "ea8b5244c504404ea97519f4b9f3d25c",
+    "elapsed_ms": 10578,
+    "round_trip_ms": 11625.81
+  },
+  "RECOGNIZED FOOD NUTRITION": {
+    "status": "ok",
+    "food_name": "pizza",
+    "serving_grams": 150,
+    "calories_kcal": 420,
+    "protein_g": 17.595,
+    "carbohydrates_g": 44.894999999999996,
+    "fat_g": 18.84,
+    "method": "existing_reference",
+    "preliminary_recipe": false,
+    "source": "Offline USDA FoodData Central",
+    "note": "Approximate values based on reference servings or assumed recipes. Portion size is not measured from the photograph.",
+    "job_id": "accf06494fd847ffb501300eb27247ed",
+    "elapsed_ms": 423,
+    "round_trip_ms": 3314.65
+  }
+}

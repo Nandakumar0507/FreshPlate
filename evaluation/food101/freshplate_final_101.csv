@@ -1,0 +1,102 @@
+label,image,clip_top1,clip_ms,net_top1,net_top3,net_ms,clip_correct,net_correct,net_top3_correct,session
+apple_pie,885848.jpg,cake,26111.84874,apple_pie,apple_pie|bread_pudding|french_toast,57.999427,false,true,true,Dec07_recovered
+baby_back_ribs,917430.jpg,steak,39400.365558,bread_pudding,bread_pudding|chicken_wings|baby_back_ribs,47.880937,false,false,true,Dec07_recovered
+baklava,890847.jpg,samosa,29336.508687,baklava,baklava|grilled_cheese_sandwich|pulled_pork_sandwich,41.064219,false,true,true,Dec07_recovered
+beef_carpaccio,859482.jpg,steak,31376.369571,beef_carpaccio,beef_carpaccio|beet_salad|bruschetta,60.472812,false,true,true,Dec07_recovered
+beef_tartare,812907.jpg,steak,26062.393063,beef_tartare,beef_tartare|waffles|beef_carpaccio,40.119375,false,true,true,Dec07_recovered
+beet_salad,881647.jpg,salad,24980.586553,beet_salad,beet_salad|baby_back_ribs|peking_duck,22.132136,false,true,true,Dec07_recovered
+beignets,822870.jpg,toast,25135.094365,beignets,beignets|apple_pie|baklava,28.817136,false,true,true,Dec07_recovered
+bibimbap,822381.jpg,salad,25312.458428,pad_thai,pad_thai|seaweed_salad|beef_carpaccio,42.16651,false,false,false,Dec07_recovered
+bread_pudding,788742.jpg,pancakes,25102.101918,peking_duck,peking_duck|foie_gras|bread_pudding,17.822604,false,false,true,Dec07_recovered
+breakfast_burrito,920571.jpg,roti,24545.28374,breakfast_burrito,breakfast_burrito|macaroni_and_cheese|omelette,33.770833,false,true,true,Dec07_recovered
+bruschetta,908968.jpg,toast,25341.606084,bruschetta,bruschetta|crab_cakes|chicken_quesadilla,33.291094,false,true,true,Dec07_recovered
+caesar_salad,830005.jpg,salad,24908.861397,caesar_salad,caesar_salad|seaweed_salad|ravioli,30.188906,false,true,true,Dec07_recovered
+cannoli,847599.jpg,ice cream,24906.638532,cannoli,cannoli|beignets|donuts,28.027656,false,true,true,Dec07_recovered
+caprese_salad,849049.jpg,omelette,25106.360303,eggs_benedict,eggs_benedict|omelette|spring_rolls,46.000677,false,false,false,Dec07_recovered
+carrot_cake,790689.jpg,cake,24884.098428,carrot_cake,carrot_cake|chocolate_cake|tiramisu,25.904531,false,true,true,Dec07_recovered
+ceviche,895716.jpg,salad,28386.615615,gnocchi,gnocchi|bruschetta|greek_salad,36.647135,false,false,false,Dec07_recovered
+cheese_plate,889566.jpg,toast,27299.158583,eggs_benedict,eggs_benedict|spring_rolls|scallops,19.947136,false,false,false,Dec07_recovered
+cheesecake,870163.jpg,cake,25142.212282,omelette,omelette|chicken_quesadilla|croque_madame,33.930469,false,false,false,Dec07_recovered
+chicken_curry,861842.jpg,butter chicken,25055.553844,strawberry_shortcake,strawberry_shortcake|beef_carpaccio|lasagna,49.406302,false,false,false,Dec07_recovered
+chicken_quesadilla,823085.jpg,roti,24704.835199,grilled_cheese_sandwich,grilled_cheese_sandwich|chicken_quesadilla|lobster_roll_sandwich,37.64151,false,false,true,Dec07_recovered
+chicken_wings,934506.jpg,fried chicken,25005.638948,chicken_wings,chicken_wings|onion_rings|nachos,17.789114,false,true,true,Dec07_recovered
+chocolate_cake,854876.jpg,cake,24968.386866,chocolate_cake,chocolate_cake|tiramisu|prime_rib,24.518854,false,true,true,Dec07_recovered
+chocolate_mousse,844325.jpg,cake,34376.235404,chocolate_mousse,chocolate_mousse|donuts|panna_cotta,56.084531,false,true,true,Dec07_recovered
+churros,864848.jpg,cake,34503.547018,carrot_cake,carrot_cake|churros|chocolate_cake,45.315729,false,false,true,Dec07_recovered
+clam_chowder,854111.jpg,curd,35903.595559,clam_chowder,clam_chowder|frozen_yogurt|ravioli,38.84198,false,true,true,Dec07_recovered
+club_sandwich,837357.jpg,salad,33421.682227,lobster_roll_sandwich,lobster_roll_sandwich|caprese_salad|paella,43.703854,false,false,false,Dec07_recovered
+crab_cakes,893530.jpg,fish fry,33204.334571,chicken_wings,chicken_wings|ice_cream|chocolate_mousse,51.993906,false,false,false,Dec07_recovered
+creme_brulee,916232.jpg,kheer,32554.14681,creme_brulee,creme_brulee|fried_rice|omelette,53.501354,false,true,true,Dec07_recovered
+croque_madame,88150.jpg,toast,32984.732696,grilled_cheese_sandwich,grilled_cheese_sandwich|croque_madame|grilled_salmon,43.245834,false,false,true,Dec07_recovered
+cup_cakes,913886.jpg,cake,32913.4353,cup_cakes,cup_cakes|donuts|onion_rings,59.421198,false,true,true,Dec07_recovered
+deviled_eggs,891166.jpg,boiled eggs,32633.164154,deviled_eggs,deviled_eggs|frozen_yogurt|strawberry_shortcake,39.507396,false,true,true,Dec07_recovered
+donuts,857351.jpg,vada,32301.896655,donuts,donuts|beignets|macarons,38.547917,false,true,true,Dec07_recovered
+dumplings,92182.jpg,idli,32575.159831,clam_chowder,clam_chowder|ravioli|french_onion_soup,39.719792,false,false,false,Dec07_recovered
+edamame,836521.jpg,rajma,35198.737018,edamame,edamame|ceviche|seaweed_salad,65.596302,false,true,true,Dec07_recovered
+eggs_benedict,836140.jpg,scrambled eggs,94162.267047,eggs_benedict,eggs_benedict|gnocchi|scallops,327.624062,false,true,true,Dec07_recovered
+escargots,887104.jpg,mixed vegetable curry,33192.088425,scallops,scallops|gnocchi|mussels,65.84151,false,false,false,Dec07_recovered
+falafel,849316.jpg,fish fry,27693.698427,crab_cakes,crab_cakes|falafel|beef_tartare,34.34,false,false,true,Dec07_recovered
+filet_mignon,84930.jpg,palak paneer,27813.818062,lasagna,lasagna|huevos_rancheros|bread_pudding,32.136979,false,false,false,Dec07_recovered
+fish_and_chips,881742.jpg,fish fry,24240.817699,french_fries,french_fries|grilled_cheese_sandwich|pulled_pork_sandwich,47.298698,false,false,false,Dec07_recovered
+foie_gras,868325.jpg,cake,25230.679261,foie_gras,foie_gras|crab_cakes|carrot_cake,33.708645,false,true,true,Dec07_recovered
+french_fries,796641.jpg,french fries,24555.161449,ice_cream,ice_cream|breakfast_burrito|frozen_yogurt,32.521302,true,false,false,Dec07_recovered
+french_onion_soup,865495.jpg,chicken soup,25101.835459,hot_and_sour_soup,hot_and_sour_soup|gnocchi|lobster_bisque,28.294739,false,false,false,Dec07_recovered
+french_toast,903317.jpg,omelette,24703.86749,pancakes,pancakes|churros|carrot_cake,33.874844,false,false,false,Dec07_recovered
+fried_calamari,862687.jpg,fish fry,24490.529782,onion_rings,onion_rings|fried_calamari|apple_pie,22.665312,false,false,true,Dec07_recovered
+fried_rice,865507.jpg,fried rice,24730.219366,risotto,risotto|fried_rice|spaghetti_carbonara,33.679948,true,false,true,Dec07_recovered
+frozen_yogurt,801625.jpg,fruit salad,24779.514001,frozen_yogurt,frozen_yogurt|creme_brulee|chocolate_mousse,33.403177,false,true,true,Dec07_recovered
+garlic_bread,911265.jpg,toast,24554.212491,chicken_quesadilla,chicken_quesadilla|garlic_bread|baklava,20.631927,false,false,true,Dec07_recovered
+gnocchi,89250.jpg,chicken soup,24407.366137,gnocchi,gnocchi|risotto|ravioli,27.394063,false,true,true,Dec07_recovered
+greek_salad,874155.jpg,salad,30867.225978,caesar_salad,caesar_salad|greek_salad|grilled_salmon,46.081146,false,false,true,Dec07_recovered
+grilled_cheese_sandwich,851609.jpg,sandwich,33644.031446,garlic_bread,garlic_bread|chicken_quesadilla|grilled_cheese_sandwich,58.19823,false,false,true,Dec07_recovered
+grilled_salmon,827311.jpg,fish fry,34372.984882,prime_rib,prime_rib|baklava|pancakes,39.781771,false,false,false,Dec07_recovered
+guacamole,849244.jpg,masala dosa,35582.006705,cheese_plate,cheese_plate|cannoli|bread_pudding,53.485678,false,false,false,Dec07_recovered
+gyoza,851811.jpg,rava dosa,35496.495507,pancakes,pancakes|omelette|garlic_bread,39.923645,false,false,false,Dec07_recovered
+hamburger,868903.jpg,hamburger,32446.734207,pancakes,pancakes|hamburger|pulled_pork_sandwich,39.503125,true,false,true,Dec07_recovered
+hot_and_sour_soup,822546.jpg,chicken soup,32238.00155,hot_and_sour_soup,hot_and_sour_soup|french_onion_soup|chicken_curry,39.07552,false,true,true,Dec07_recovered
+hot_dog,893996.jpg,sandwich,30093.653426,hot_dog,hot_dog|spring_rolls|macarons,89.622136,false,true,true,Dec07_recovered
+huevos_rancheros,898352.jpg,egg biryani,26132.447959,hummus,hummus|onion_rings|chicken_curry,33.660365,false,false,false,Dec07_recovered
+hummus,90847.jpg,coconut chutney,25708.373427,hummus,hummus|ravioli|clam_chowder,37.752083,false,true,true,Dec07_recovered
+ice_cream,795635.jpg,ice cream,24962.960251,ice_cream,ice_cream|chocolate_mousse|chocolate_cake,23.890209,true,true,true,Dec07_recovered
+lasagna,826119.jpg,fish curry,24640.13072,french_onion_soup,french_onion_soup|creme_brulee|escargots,33.293697,false,false,false,Dec07_recovered
+lobster_bisque,832653.jpg,dal makhani,24664.464261,lobster_bisque,lobster_bisque|hot_and_sour_soup|pancakes,31.645417,false,true,true,Dec07_recovered
+lobster_roll_sandwich,900551.jpg,sandwich,24628.938845,lobster_roll_sandwich,lobster_roll_sandwich|garlic_bread|bruschetta,32.104375,false,true,true,Dec07_recovered
+macaroni_and_cheese,902528.jpg,pasta,24439.69046,macaroni_and_cheese,macaroni_and_cheese|gnocchi|risotto,33.65026,false,true,true,Dec07_recovered
+macarons,773688.jpg,ice cream,24461.868376,macarons,macarons|cup_cakes|ice_cream,33.42375,false,true,true,Dec07_recovered
+miso_soup,923836.jpg,chicken soup,24415.692647,miso_soup,miso_soup|lobster_bisque|creme_brulee,38.017083,false,true,true,Dec07_recovered
+mussels,872069.jpg,fish fry,24733.53973,mussels,mussels|escargots|paella,33.554271,false,true,true,Dec07_recovered
+nachos,89589.jpg,pav bhaji,24193.073949,beet_salad,beet_salad|beef_carpaccio|bruschetta,49.348021,false,false,false,Dec07_recovered
+omelette,921123.jpg,omelette,24487.654574,eggs_benedict,eggs_benedict|omelette|breakfast_burrito,22.862812,true,false,true,Dec07_recovered
+onion_rings,784882.jpg,vada,24546.072908,onion_rings,onion_rings|apple_pie|donuts,24.634635,false,true,true,Dec07_recovered
+oysters,949647.jpg,fish fry,24716.891136,oysters,oysters|escargots|chicken_quesadilla,27.733437,false,true,true,Dec07_recovered
+pad_thai,842387.jpg,noodles,24343.98572,pad_thai,pad_thai|spaghetti_carbonara|fried_rice,39.860573,false,true,true,Dec07_recovered
+paella,875955.jpg,fried rice,34833.561341,paella,paella|mussels|scallops,47.39375,false,true,true,Dec07_recovered
+pancakes,91756.jpg,pancakes,33987.437487,pancakes,pancakes|french_onion_soup|garlic_bread,46.073437,true,true,true,Dec07_recovered
+panna_cotta,928965.jpg,cake,33186.597696,panna_cotta,panna_cotta|escargots|seaweed_salad,38.957396,false,true,true,Dec07_recovered
+peking_duck,870585.jpg,dumplings,33832.448946,pancakes,pancakes|cheese_plate|waffles,39.140677,false,false,false,Dec07_recovered
+pho,919134.jpg,chicken soup,32659.884571,pho,pho|hot_and_sour_soup|ramen,32.836979,false,true,true,Dec07_recovered
+pizza,930553.jpg,pizza,32331.73978,pizza,pizza|beef_carpaccio|lasagna,55.076979,true,true,true,Dec07_recovered
+pork_chop,860863.jpg,steak,32554.632332,prime_rib,prime_rib|pork_chop|hamburger,55.120416,false,false,true,Dec07_recovered
+poutine,860886.jpg,french fries,32767.505769,poutine,poutine|french_fries|pulled_pork_sandwich,39.788593,false,true,true,Dec07_recovered
+prime_rib,842936.jpg,steak,32285.881915,prime_rib,prime_rib|steak|beef_tartare,55.180833,false,true,true,Dec07_recovered
+pulled_pork_sandwich,92641.jpg,hamburger,32592.647487,pulled_pork_sandwich,pulled_pork_sandwich|prime_rib|baby_back_ribs,53.177343,false,true,true,Dec07_recovered
+ramen,802447.jpg,ramen,32682.851966,pho,pho|ramen|miso_soup,31.225937,true,false,true,Dec07_recovered
+ravioli,845868.jpg,uttapam,32452.919519,fried_rice,fried_rice|macaroni_and_cheese|spaghetti_carbonara,42.33099,false,false,false,Dec07_recovered
+red_velvet_cake,870345.jpg,cake,33497.983164,red_velvet_cake,red_velvet_cake|chocolate_cake|carrot_cake,48.144688,false,true,true,Dec07_recovered
+risotto,798423.jpg,upma,33029.275508,gnocchi,gnocchi|fried_rice|shrimp_and_grits,26.668282,false,false,false,Dec07_recovered
+samosa,878161.jpg,samosa,32489.613113,samosa,samosa|fish_and_chips|omelette,39.334427,true,true,true,Dec07_recovered
+sashimi,8151.jpg,sushi,32844.103112,sashimi,sashimi|panna_cotta|peking_duck,59.220989,false,true,true,Dec07_recovered
+scallops,918008.jpg,steak,24537.714053,scallops,scallops|escargots|gnocchi,33.236042,false,true,true,Dec07_recovered
+seaweed_salad,91368.jpg,salad,24600.770928,beet_salad,beet_salad|pork_chop|seaweed_salad,23.950677,false,false,true,Dec07_recovered
+shrimp_and_grits,89972.jpg,fish curry,24521.346761,shrimp_and_grits,shrimp_and_grits|risotto|ravioli,43.577343,false,true,true,Dec07_recovered
+spaghetti_bolognese,805225.jpg,spaghetti,24266.031605,spaghetti_bolognese,spaghetti_bolognese|baby_back_ribs|waffles,36.188698,false,true,true,Dec07_recovered
+spaghetti_carbonara,852457.jpg,pasta,25984.988376,lasagna,lasagna|pizza|risotto,72.675834,false,false,false,Dec07_recovered
+spring_rolls,895402.jpg,spring rolls,37636.728683,spring_rolls,spring_rolls|tuna_tartare|deviled_eggs,31.926718,true,true,true,Dec07_recovered
+steak,904856.jpg,steak,33344.884779,lasagna,lasagna|pizza|pork_chop,55.247188,true,false,false,Dec07_recovered
+strawberry_shortcake,886094.jpg,cake,33717.525717,bread_pudding,bread_pudding|strawberry_shortcake|ravioli,55.058177,false,false,true,Dec07_recovered
+sushi,909848.jpg,sushi,32695.753789,beignets,beignets|sushi|donuts,40.32651,true,false,true,Dec07_recovered
+tacos,857190.jpg,spring rolls,32357.54504,ceviche,ceviche|tacos|chicken_quesadilla,51.016979,false,false,true,Dec07_recovered
+takoyaki,818257.jpg,gulab jamun,11418.299214,takoyaki,takoyaki|pulled_pork_sandwich|bread_pudding,15.043593,false,true,true,Dec09_additional
+tiramisu,893067.jpg,dal makhani,11423.374423,creme_brulee,creme_brulee|tiramisu|beignets,15.592761,false,false,true,Dec09_additional
+tuna_tartare,884242.jpg,steak,11300.509839,filet_mignon,filet_mignon|peking_duck|steak,16.137291,false,false,false,Dec09_additional
+waffles,901565.jpg,waffles,11324.68036,waffles,waffles|pizza|escargots,15.604167,true,true,true,Dec09_additional

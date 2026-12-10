@@ -1,0 +1,16 @@
+label,image,clip_top1,clip_ms,net_top1,net_top3,net_ms,clip_correct,net_correct,net_top3_correct,session
+chicken_curry,861842.jpg,butter chicken,25055.553844,strawberry_shortcake,strawberry_shortcake|beef_carpaccio|lasagna,49.406302,false,false,false,Dec07_recovered
+dumplings,92182.jpg,idli,32575.159831,clam_chowder,clam_chowder|ravioli|french_onion_soup,39.719792,false,false,false,Dec07_recovered
+french_fries,796641.jpg,french fries,24555.161449,ice_cream,ice_cream|breakfast_burrito|frozen_yogurt,32.521302,true,false,false,Dec07_recovered
+fried_rice,865507.jpg,fried rice,24730.219366,risotto,risotto|fried_rice|spaghetti_carbonara,33.679948,true,false,true,Dec07_recovered
+hamburger,868903.jpg,hamburger,32446.734207,pancakes,pancakes|hamburger|pulled_pork_sandwich,39.503125,true,false,true,Dec07_recovered
+ice_cream,795635.jpg,ice cream,24962.960251,ice_cream,ice_cream|chocolate_mousse|chocolate_cake,23.890209,true,true,true,Dec07_recovered
+omelette,921123.jpg,omelette,24487.654574,eggs_benedict,eggs_benedict|omelette|breakfast_burrito,22.862812,true,false,true,Dec07_recovered
+pancakes,91756.jpg,pancakes,33987.437487,pancakes,pancakes|french_onion_soup|garlic_bread,46.073437,true,true,true,Dec07_recovered
+pizza,930553.jpg,pizza,32331.73978,pizza,pizza|beef_carpaccio|lasagna,55.076979,true,true,true,Dec07_recovered
+ramen,802447.jpg,ramen,32682.851966,pho,pho|ramen|miso_soup,31.225937,true,false,true,Dec07_recovered
+samosa,878161.jpg,samosa,32489.613113,samosa,samosa|fish_and_chips|omelette,39.334427,true,true,true,Dec07_recovered
+spring_rolls,895402.jpg,spring rolls,37636.728683,spring_rolls,spring_rolls|tuna_tartare|deviled_eggs,31.926718,true,true,true,Dec07_recovered
+steak,904856.jpg,steak,33344.884779,lasagna,lasagna|pizza|pork_chop,55.247188,true,false,false,Dec07_recovered
+sushi,909848.jpg,sushi,32695.753789,beignets,beignets|sushi|donuts,40.32651,true,false,true,Dec07_recovered
+waffles,901565.jpg,waffles,11324.68036,waffles,waffles|pizza|escargots,15.604167,true,true,true,Dec09_additional
